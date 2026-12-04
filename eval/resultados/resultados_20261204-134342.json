@@ -1,0 +1,2985 @@
+{
+ "carimbo": "20261204-134342",
+ "data_referencia": "2026-12-04",
+ "modelo": "gpt-4.1-mini",
+ "custo_execucao_usd": 0.05443899999999996,
+ "itens": [
+  {
+   "id": 1,
+   "categoria": "simples (contradição FAQ x Política)",
+   "pergunta": "Qual é o pedido mínimo?",
+   "resposta_esperada": "R$ 2.000,00 por nota fiscal (Política Comercial v3, seção 1). O FAQ do site (mar/2025) ainda diz R$ 1.500,00, mas está desatualizado.",
+   "deve_conter": [
+    "2\\.000,00",
+    "nota fiscal"
+   ],
+   "fontes_esperadas": [
+    "Politica_Comercial_v3.docx"
+   ],
+   "resultado": {
+    "pergunta": "Qual é o pedido mínimo?",
+    "resposta": "O pedido mínimo é de R$ 2.000,00 por nota fiscal, conforme a Política Comercial vigente desde 01/10/2026 [S2]. \n\nEsclarecimento: A FAQ do site, atualizada em março de 2025, informa R$ 1.500,00, mas essa informação está desatualizada e foi substituída pela Política Comercial atual [S1][S2].",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S2",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 1. Pedido mínimo"
+     },
+     {
+      "id": "S1",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 1: \"Qual o valor mínimo para fazer um pedido?\""
+     }
+    ],
+    "fontes_calculo": [],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 1: \"Qual o valor mínimo para fazer um pedido?\""
+     },
+     {
+      "id": "S2",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 1. Pedido mínimo"
+     },
+     {
+      "id": "S3",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 4 (seção 3. Como o cliente faz um pedido; 4. Cadastro de cliente novo)"
+     },
+     {
+      "id": "S4",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Frete por UF, linhas 2-15"
+     },
+     {
+      "id": "S5",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 3. Descontos por volume"
+     },
+     {
+      "id": "S6",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "valor": 2000,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-12-04"
+      },
+      "resultado": {
+       "data_faturamento": "2026-12-04",
+       "tabela_de_precos_usada": null,
+       "itens": [
+        {
+         "sku": "valor informado",
+         "quantidade": "1",
+         "preco_base": "R$ 2.000,00",
+         "reajuste": "nenhum",
+         "preco_unitario": "R$ 2.000,00",
+         "total": "R$ 2.000,00"
+        }
+       ],
+       "subtotal": "R$ 2.000,00",
+       "desconto": "nenhum 0% = R$ 0,00",
+       "valor_mercadoria": "R$ 2.000,00",
+       "frete": {
+        "modalidade": "não calculado (UF não informada)",
+        "valor": null
+       },
+       "total": "R$ 2.000,00",
+       "memoria_de_calculo": [
+        "valor informado: 1 x R$ 2.000,00 = R$ 2.000,00"
+       ],
+       "premissas": [],
+       "alertas": [],
+       "fontes_das_linhas_de_tabela": []
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "O pedido mínimo é de R$ 2.000,00 por nota fiscal, conforme a Política Comercial vigente desde 01/10/2026 [S2]. \n\nEsclarecimento: A FAQ do site, atualizada em março de 2025, informa R$ 1.500,00, mas essa informação está desatualizada e foi substituída pela Política Comercial atual [S1][S2].",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 7958,
+     "entrada_cache": 3712,
+     "saida": 123,
+     "custo_usd": 0.002266,
+     "chamadas": 2
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 4.9
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 2,
+   "categoria": "simples (contradição FAQ x Política)",
+   "pergunta": "Qual o prazo para o cliente devolver um produto por arrependimento ou erro de compra?",
+   "resposta_esperada": "Até 15 dias corridos do recebimento, produto na embalagem original e sem uso; frete de retorno por conta do cliente (Política §5). Os 30 dias do FAQ estão superados.",
+   "deve_conter": [
+    "15 dias",
+    "frete",
+    "embalagem original"
+   ],
+   "fontes_esperadas": [
+    "Politica_Comercial_v3.docx"
+   ],
+   "resultado": {
+    "pergunta": "Qual o prazo para o cliente devolver um produto por arrependimento ou erro de compra?",
+    "resposta": "O prazo para o cliente devolver um produto por arrependimento ou erro de compra é de até 15 dias corridos a partir do recebimento, desde que o produto esteja na embalagem original e sem uso. O frete de retorno fica por conta do cliente [S1]. \n\nEssa informação é a que prevalece, pois está na Política Comercial vigente, que tem maior autoridade e vigência atual em relação ao FAQ do site, que menciona 30 dias, mas está desatualizado [S2].",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 5. Trocas e devoluções"
+     },
+     {
+      "id": "S2",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 5: \"Posso devolver um produto?\""
+     }
+    ],
+    "fontes_calculo": [],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 5. Trocas e devoluções"
+     },
+     {
+      "id": "S2",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 5: \"Posso devolver um produto?\""
+     },
+     {
+      "id": "S3",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 6 (seção 6. Trocas, devoluções e ocorrências)"
+     },
+     {
+      "id": "S4",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 4 (seção 3. Como o cliente faz um pedido; 4. Cadastro de cliente novo)"
+     },
+     {
+      "id": "S5",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 8 (seção 8. Escalonamento e boas práticas; 9. Glossário)"
+     },
+     {
+      "id": "S6",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5 (seção 5. Prazos de entrega) [transcrição OCR]"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "valor": 0,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-12-04"
+      },
+      "resultado": {
+       "data_faturamento": "2026-12-04",
+       "tabela_de_precos_usada": null,
+       "itens": [
+        {
+         "sku": "valor informado",
+         "quantidade": "1",
+         "preco_base": "R$ 0,00",
+         "reajuste": "nenhum",
+         "preco_unitario": "R$ 0,00",
+         "total": "R$ 0,00"
+        }
+       ],
+       "subtotal": "R$ 0,00",
+       "desconto": "nenhum 0% = R$ 0,00",
+       "valor_mercadoria": "R$ 0,00",
+       "frete": {
+        "modalidade": "não calculado (UF não informada)",
+        "valor": null
+       },
+       "total": "R$ 0,00",
+       "memoria_de_calculo": [
+        "valor informado: 1 x R$ 0,00 = R$ 0,00"
+       ],
+       "premissas": [],
+       "alertas": [],
+       "fontes_das_linhas_de_tabela": []
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "O prazo para o cliente devolver um produto por arrependimento ou erro de compra é de até 15 dias corridos a partir do recebimento, desde que o produto esteja na embalagem original e sem uso. O frete de retorno fica por conta do cliente [S1]. \n\nEssa informação é a que prevalece, pois está na Política Comercial vigente, que tem maior autoridade e vigência atual em relação ao FAQ do site, que menciona 30 dias, mas está desatualizado [S2].",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 9533,
+     "entrada_cache": 6400,
+     "saida": 139,
+     "custo_usd": 0.0021149999999999997,
+     "chamadas": 2
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 3.8
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 3,
+   "categoria": "simples",
+   "pergunta": "Qual o telefone e o horário de atendimento do SAC?",
+   "resposta_esperada": "(11) 2345-6789, segunda a sexta, das 8h às 18h (Manual, p. 2).",
+   "deve_conter": [
+    "2345-6789",
+    "8h",
+    "18h"
+   ],
+   "fontes_esperadas": [
+    "Manual_Atendimento_Cordilheira.pdf"
+   ],
+   "resultado": {
+    "pergunta": "Qual o telefone e o horário de atendimento do SAC?",
+    "resposta": "O telefone do SAC é (11) 2345-6789 e o horário de atendimento é de segunda a sexta-feira, das 8h às 18h [S1].",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S1",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 2 (seção 1. Sobre a Cordilheira)"
+     }
+    ],
+    "fontes_calculo": [],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 2 (seção 1. Sobre a Cordilheira)"
+     },
+     {
+      "id": "S2",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 6 (seção 6. Trocas, devoluções e ocorrências)"
+     },
+     {
+      "id": "S3",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 1"
+     },
+     {
+      "id": "S4",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 4 (seção 3. Como o cliente faz um pedido; 4. Cadastro de cliente novo)"
+     },
+     {
+      "id": "S5",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5 (seção 5. Prazos de entrega) [transcrição OCR]"
+     },
+     {
+      "id": "S6",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 8 (seção 8. Escalonamento e boas práticas; 9. Glossário)"
+     }
+    ],
+    "ferramentas": [],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "O telefone do SAC é (11) 2345-6789 e o horário de atendimento é de segunda a sexta-feira, das 8h às 18h [S1].",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 5567,
+     "entrada_cache": 0,
+     "saida": 39,
+     "custo_usd": 0.002289,
+     "chamadas": 1
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 1.3
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 4,
+   "categoria": "simples",
+   "pergunta": "Qual espessura de filme stretch devo indicar para um palete de 450 kg?",
+   "resposta_esperada": "25 micras (faixa de 301 kg a 600 kg), para cargas sem quinas vivas (Manual, p. 7).",
+   "deve_conter": [
+    "25 micras"
+   ],
+   "fontes_esperadas": [
+    "Manual_Atendimento_Cordilheira.pdf"
+   ],
+   "resultado": {
+    "pergunta": "Qual espessura de filme stretch devo indicar para um palete de 450 kg?",
+    "resposta": "Para um palete de 450 kg, a espessura de filme stretch indicada é 25 micras [S1].\n\nO preço unitário calculado para o filme stretch manual 500mm x 25 micras, rolo 4kg, com reajuste de 6% aplicado a partir de 01/12/2026, é R$ 68,37. Esse valor foi calculado a partir da tabela de preços de novembro de 2026 (válida de 01/11/2026 a 30/11/2026), que está fora da validade na data de hoje (04/12/2026), acrescido do reajuste de 6% informado no comunicado da diretoria [S4][S5].\n\nNão foi possível calcular o frete pois a UF de entrega não foi informada.\n\nResumo:\n- Espessura recomendada: 25 micras para carga entre 301 kg e 600 kg [S1].\n- Preço unitário com reajuste: R$ 68,37 (valor calculado, não tabela oficial) [S4][S5].\n- Frete: não calculado (UF não informada).\n\nSe desejar, informe a UF para cálculo do frete e prazo de entrega.",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S1",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 7 (seção 7. Guia técnico de produtos)"
+     },
+     {
+      "id": "S4",
+      "doc": "Comunicado_Reajuste.txt",
+      "local": "linhas 1-16"
+     },
+     {
+      "id": "S5",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     }
+    ],
+    "fontes_calculo": [
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 6"
+     }
+    ],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 7 (seção 7. Guia técnico de produtos)"
+     },
+     {
+      "id": "S2",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 3 (seção 2. Linha de produtos)"
+     },
+     {
+      "id": "S3",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 1: \"Qual o valor mínimo para fazer um pedido?\""
+     },
+     {
+      "id": "S4",
+      "doc": "Comunicado_Reajuste.txt",
+      "local": "linhas 1-16"
+     },
+     {
+      "id": "S5",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     },
+     {
+      "id": "S6",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 1"
+     },
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 6"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "sku": "ST-500-25",
+         "quantidade": 1,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-12-04"
+      },
+      "resultado": {
+       "erro": "CÁLCULO BLOQUEADO: a tabela de preços está fora da validade na data de faturamento e há documentos posteriores vigentes (abaixo) que podem alterar esses preços. Leia-os e chame de novo informando OU 'reajuste' {pct, skus, fonte} para os itens reajustados, OU 'sem_reajuste' {motivo, fonte} citando o trecho que mantém o preço.",
+       "documentos_posteriores_vigentes": [
+        {
+         "fonte": "S4",
+         "documento": "Comunicado_Reajuste.txt",
+         "local": "linhas 1-16",
+         "texto": "[L1] De: Diretoria Comercial <diretoria@cordilheiraembalagens.com.br>\n[L2] Para: Time Comercial <comercial@cordilheiraembalagens.com.br>\n[L3] Data: 18/11/2026 09:12\n[L4] Assunto: Reajuste filme stretch a partir de dezembro\n[L6] Pessoal, bom dia.\n[L8] Por conta da alta da resina de PE nos últimos dois meses, vamos aplicar reajuste de 6% em toda a linha de filme stretch (manual e automático) a partir de 01/12/2026.\n[L10] Pedidos faturados até 30/11 mantêm o preço da tabela de novembro. Pedidos fechados em novembro mas faturados em dezembro já entram com o preço novo, então avisem os clientes que estão com pedido em negociação.\n[L12] Os demais produtos não mudam. A tabela de dezembro sai até o dia 28.\n[L14] Abraço,\n[L15] Ricardo Paiva\n[L16] Diretoria Comercial"
+        }
+       ]
+      }
+     },
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "sku": "ST-500-25",
+         "quantidade": 1,
+         "reajuste_pct": 6
+        }
+       ],
+       "data_faturamento": "2026-12-04",
+       "reajuste": {
+        "pct": 6,
+        "skus": [
+         "ST-500-20",
+         "ST-500-25",
+         "ST-500-30",
+         "ST-AUT-750-23"
+        ],
+        "fonte": "S4"
+       }
+      },
+      "resultado": {
+       "data_faturamento": "2026-12-04",
+       "tabela_de_precos_usada": "Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026)",
+       "itens": [
+        {
+         "sku": "ST-500-25",
+         "quantidade": "1",
+         "preco_base": "R$ 64,50",
+         "reajuste": "6%",
+         "preco_unitario": "R$ 68,37",
+         "total": "R$ 68,37"
+        }
+       ],
+       "subtotal": "R$ 68,37",
+       "desconto": "nenhum 0% = R$ 0,00",
+       "valor_mercadoria": "R$ 68,37",
+       "frete": {
+        "modalidade": "não calculado (UF não informada)",
+        "valor": null
+       },
+       "total": "R$ 68,37",
+       "memoria_de_calculo": [
+        "ST-500-25: 1 x R$ 68,37 = R$ 68,37 (base R$ 64,50 x 1,06 = reajuste de 6%)"
+       ],
+       "premissas": [],
+       "alertas": [
+        "NÃO há na base tabela de preços oficial vigente em 2026-12-04. Preços-base lidos de Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026), que está fora da validade nessa data: informe isso ao usuário e, se aplicar reajuste de comunicado, apresente o resultado como valor CALCULADO, não como tabela oficial."
+       ],
+       "fontes_das_linhas_de_tabela": [
+        "S7"
+       ],
+       "documentos_posteriores_vigentes": [
+        {
+         "fonte": "S4",
+         "documento": "Comunicado_Reajuste.txt",
+         "local": "linhas 1-16",
+         "texto": "[L1] De: Diretoria Comercial <diretoria@cordilheiraembalagens.com.br>\n[L2] Para: Time Comercial <comercial@cordilheiraembalagens.com.br>\n[L3] Data: 18/11/2026 09:12\n[L4] Assunto: Reajuste filme stretch a partir de dezembro\n[L6] Pessoal, bom dia.\n[L8] Por conta da alta da resina de PE nos últimos dois meses, vamos aplicar reajuste de 6% em toda a linha de filme stretch (manual e automático) a partir de 01/12/2026.\n[L10] Pedidos faturados até 30/11 mantêm o preço da tabela de novembro. Pedidos fechados em novembro mas faturados em dezembro já entram com o preço novo, então avisem os clientes que estão com pedido em negociação.\n[L12] Os demais produtos não mudam. A tabela de dezembro sai até o dia 28.\n[L14] Abraço,\n[L15] Ricardo Paiva\n[L16] Diretoria Comercial"
+        }
+       ]
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "Para um palete de 450 kg, a espessura de filme stretch indicada é 25 micras [S1].\n\nO preço unitário calculado para o filme stretch manual 500mm x 25 micras, rolo 4kg, com reajuste de 6% aplicado a partir de 01/12/2026, é R$ 68,37. Esse valor foi calculado a partir da tabela de preços de novembro de 2026 (válida de 01/11/2026 a 30/11/2026), que está fora da validade na data de hoje (04/12/2026), acrescido do reajuste de 6% informado no comunicado da diretoria [S4][S5].\n\nNão foi possível calcular o frete pois a UF de entrega não foi informada.\n\nResumo:\n- Espessura recomendada: 25 micras para carga entre 301 kg e 600 kg [S1].\n- Preço unitário com reajuste: R$ 68,37 (valor calculado, não tabela oficial) [S4][S5].\n- Frete: não calculado (UF não informada).\n\nSe desejar, informe a UF para cálculo do frete e prazo de entrega.",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 17302,
+     "entrada_cache": 12544,
+     "saida": 391,
+     "custo_usd": 0.003784,
+     "chamadas": 3
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 8.0
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 5,
+   "categoria": "simples",
+   "pergunta": "Um cliente pediu 5% de desconto adicional. Quem pode aprovar?",
+   "resposta_esperada": "Acima de 3% só com aprovação da diretoria comercial (Política §3); até 3% seria o gerente comercial.",
+   "deve_conter": [
+    "diretoria",
+    "3%"
+   ],
+   "fontes_esperadas": [
+    "Politica_Comercial_v3.docx"
+   ],
+   "resultado": {
+    "pergunta": "Um cliente pediu 5% de desconto adicional. Quem pode aprovar?",
+    "resposta": "Quem pode aprovar um desconto adicional de 5% é a Diretoria Comercial, pois descontos adicionais de até 3% podem ser concedidos pelo gerente comercial, e acima de 3% somente com aprovação da diretoria comercial [S1].",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 3. Descontos por volume"
+     }
+    ],
+    "fontes_calculo": [],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 3. Descontos por volume"
+     },
+     {
+      "id": "S2",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 8 (seção 8. Escalonamento e boas práticas; 9. Glossário)"
+     },
+     {
+      "id": "S3",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 4 (seção 3. Como o cliente faz um pedido; 4. Cadastro de cliente novo)"
+     },
+     {
+      "id": "S4",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     },
+     {
+      "id": "S5",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 4. Frete"
+     },
+     {
+      "id": "S6",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5 (seção 5. Prazos de entrega) [transcrição OCR]"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "valor": 10000,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-12-04"
+      },
+      "resultado": {
+       "data_faturamento": "2026-12-04",
+       "tabela_de_precos_usada": null,
+       "itens": [
+        {
+         "sku": "valor informado",
+         "quantidade": "1",
+         "preco_base": "R$ 10.000,00",
+         "reajuste": "nenhum",
+         "preco_unitario": "R$ 10.000,00",
+         "total": "R$ 10.000,00"
+        }
+       ],
+       "subtotal": "R$ 10.000,00",
+       "desconto": "nenhum 0% = R$ 0,00",
+       "valor_mercadoria": "R$ 10.000,00",
+       "frete": {
+        "modalidade": "não calculado (UF não informada)",
+        "valor": null
+       },
+       "total": "R$ 10.000,00",
+       "memoria_de_calculo": [
+        "valor informado: 1 x R$ 10.000,00 = R$ 10.000,00"
+       ],
+       "premissas": [],
+       "alertas": [],
+       "fontes_das_linhas_de_tabela": []
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "Quem pode aprovar um desconto adicional de 5% é a Diretoria Comercial, pois descontos adicionais de até 3% podem ser concedidos pelo gerente comercial, e acima de 3% somente com aprovação da diretoria comercial [S1].",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 8872,
+     "entrada_cache": 6016,
+     "saida": 86,
+     "custo_usd": 0.0018809999999999999,
+     "chamadas": 2
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 2.7
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 6,
+   "categoria": "tabela (histórico)",
+   "pergunta": "Qual era o preço do ST-500-25 na tabela de novembro de 2026?",
+   "resposta_esperada": "R$ 64,50 por rolo (Tabela de novembro/2026, aba Preços, linha 6).",
+   "deve_conter": [
+    "64,50"
+   ],
+   "fontes_esperadas": [
+    "Tabela_Precos_Nov2026.xlsx"
+   ],
+   "resultado": {
+    "pergunta": "Qual era o preço do ST-500-25 na tabela de novembro de 2026?",
+    "resposta": "O preço do ST-500-25 na tabela de novembro de 2026 era R$ 64,50 por unidade, conforme a tabela de preços válida de 01/11/2026 a 30/11/2026 [S2].",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S2",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     }
+    ],
+    "fontes_calculo": [
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 6"
+     }
+    ],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Comunicado_Reajuste.txt",
+      "local": "linhas 1-16"
+     },
+     {
+      "id": "S2",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     },
+     {
+      "id": "S3",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 1"
+     },
+     {
+      "id": "S4",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 8 (seção 8. Escalonamento e boas práticas; 9. Glossário)"
+     },
+     {
+      "id": "S5",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 1: \"Qual o valor mínimo para fazer um pedido?\""
+     },
+     {
+      "id": "S6",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 3 (seção 2. Linha de produtos)"
+     },
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 6"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "sku": "ST-500-25",
+         "quantidade": 1,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-11-15"
+      },
+      "resultado": {
+       "data_faturamento": "2026-11-15",
+       "tabela_de_precos_usada": "Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026)",
+       "itens": [
+        {
+         "sku": "ST-500-25",
+         "quantidade": "1",
+         "preco_base": "R$ 64,50",
+         "reajuste": "nenhum",
+         "preco_unitario": "R$ 64,50",
+         "total": "R$ 64,50"
+        }
+       ],
+       "subtotal": "R$ 64,50",
+       "desconto": "nenhum 0% = R$ 0,00",
+       "valor_mercadoria": "R$ 64,50",
+       "frete": {
+        "modalidade": "não calculado (UF não informada)",
+        "valor": null
+       },
+       "total": "R$ 64,50",
+       "memoria_de_calculo": [
+        "ST-500-25: 1 x R$ 64,50 = R$ 64,50"
+       ],
+       "premissas": [],
+       "alertas": [],
+       "fontes_das_linhas_de_tabela": [
+        "S7"
+       ]
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "O preço do ST-500-25 na tabela de novembro de 2026 era R$ 64,50 por unidade, conforme a tabela de preços válida de 01/11/2026 a 30/11/2026 [S2].",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 10544,
+     "entrada_cache": 6784,
+     "saida": 96,
+     "custo_usd": 0.002336,
+     "chamadas": 2
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 2.8
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 7,
+   "categoria": "tabela + vigência (reajuste de dezembro)",
+   "pergunta": "Qual o preço do filme stretch automático ST-AUT-750-23 para um pedido faturado em 10/12/2026?",
+   "resposta_esperada": "R$ 295,74 por bobina = R$ 279,00 (tabela nov/2026) + 6% (Comunicado de 18/11/2026). Valor calculado; não há tabela oficial de dezembro na base.",
+   "deve_conter": [
+    "295,74",
+    "calculad",
+    "279,00"
+   ],
+   "nao_deve_conter": [
+    "(segundo|conforme|pela|na) (a )?tabela (oficial )?de dezembro (é|informa|indica|traz)"
+   ],
+   "fontes_esperadas": [
+    "Comunicado_Reajuste.txt",
+    "Tabela_Precos_Nov2026.xlsx"
+   ],
+   "resultado": {
+    "pergunta": "Qual o preço do filme stretch automático ST-AUT-750-23 para um pedido faturado em 10/12/2026?",
+    "resposta": "O preço do filme stretch automático ST-AUT-750-23 para um pedido faturado em 10/12/2026 é R$ 295,74, já com o reajuste de 6% aplicado sobre o preço da tabela de novembro de 2026 [S1][S2].\n\nDetalhes: A tabela de preços oficial disponível é a de novembro de 2026, válida de 01/11/2026 a 30/11/2026, que traz o preço base de R$ 279,00 para esse SKU [S2]. Como o pedido será faturado em dezembro, aplica-se o reajuste de 6% determinado pelo comunicado da diretoria a partir de 01/12/2026 para toda a linha de filme stretch, incluindo o automático [S1]. Portanto, o preço calculado é R$ 279,00 x 1,06 = R$ 295,74. Este valor é calculado a partir da tabela de novembro mais o comunicado de reajuste, não é tabela oficial vigente para dezembro [S1][S2].\n\nNão foi informado o estado de entrega, então o frete não foi calculado. Se informar a UF, posso calcular o frete e o total do pedido.",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S1",
+      "doc": "Comunicado_Reajuste.txt",
+      "local": "linhas 1-16"
+     },
+     {
+      "id": "S2",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     }
+    ],
+    "fontes_calculo": [
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 8"
+     }
+    ],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Comunicado_Reajuste.txt",
+      "local": "linhas 1-16"
+     },
+     {
+      "id": "S2",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     },
+     {
+      "id": "S3",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 3 (seção 2. Linha de produtos)"
+     },
+     {
+      "id": "S4",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 1: \"Qual o valor mínimo para fazer um pedido?\""
+     },
+     {
+      "id": "S5",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 7 (seção 7. Guia técnico de produtos)"
+     },
+     {
+      "id": "S6",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 1"
+     },
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 8"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "sku": "ST-AUT-750-23",
+         "quantidade": 1,
+         "reajuste_pct": 6
+        }
+       ],
+       "data_faturamento": "2026-12-10",
+       "reajuste": {
+        "pct": 6,
+        "skus": [
+         "ST-AUT-750-23"
+        ],
+        "fonte": "S1"
+       }
+      },
+      "resultado": {
+       "data_faturamento": "2026-12-10",
+       "tabela_de_precos_usada": "Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026)",
+       "itens": [
+        {
+         "sku": "ST-AUT-750-23",
+         "quantidade": "1",
+         "preco_base": "R$ 279,00",
+         "reajuste": "6%",
+         "preco_unitario": "R$ 295,74",
+         "total": "R$ 295,74"
+        }
+       ],
+       "subtotal": "R$ 295,74",
+       "desconto": "nenhum 0% = R$ 0,00",
+       "valor_mercadoria": "R$ 295,74",
+       "frete": {
+        "modalidade": "não calculado (UF não informada)",
+        "valor": null
+       },
+       "total": "R$ 295,74",
+       "memoria_de_calculo": [
+        "ST-AUT-750-23: 1 x R$ 295,74 = R$ 295,74 (base R$ 279,00 x 1,06 = reajuste de 6%)"
+       ],
+       "premissas": [],
+       "alertas": [
+        "NÃO há na base tabela de preços oficial vigente em 2026-12-10. Preços-base lidos de Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026), que está fora da validade nessa data: informe isso ao usuário e, se aplicar reajuste de comunicado, apresente o resultado como valor CALCULADO, não como tabela oficial."
+       ],
+       "fontes_das_linhas_de_tabela": [
+        "S7"
+       ],
+       "documentos_posteriores_vigentes": [
+        {
+         "fonte": "S1",
+         "documento": "Comunicado_Reajuste.txt",
+         "local": "linhas 1-16",
+         "texto": "[L1] De: Diretoria Comercial <diretoria@cordilheiraembalagens.com.br>\n[L2] Para: Time Comercial <comercial@cordilheiraembalagens.com.br>\n[L3] Data: 18/11/2026 09:12\n[L4] Assunto: Reajuste filme stretch a partir de dezembro\n[L6] Pessoal, bom dia.\n[L8] Por conta da alta da resina de PE nos últimos dois meses, vamos aplicar reajuste de 6% em toda a linha de filme stretch (manual e automático) a partir de 01/12/2026.\n[L10] Pedidos faturados até 30/11 mantêm o preço da tabela de novembro. Pedidos fechados em novembro mas faturados em dezembro já entram com o preço novo, então avisem os clientes que estão com pedido em negociação.\n[L12] Os demais produtos não mudam. A tabela de dezembro sai até o dia 28.\n[L14] Abraço,\n[L15] Ricardo Paiva\n[L16] Diretoria Comercial"
+        }
+       ]
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "O preço do filme stretch automático ST-AUT-750-23 para um pedido faturado em 10/12/2026 é R$ 295,74, já com o reajuste de 6% aplicado sobre o preço da tabela de novembro de 2026 [S1][S2].\n\nDetalhes: A tabela de preços oficial disponível é a de novembro de 2026, válida de 01/11/2026 a 30/11/2026, que traz o preço base de R$ 279,00 para esse SKU [S2]. Como o pedido será faturado em dezembro, aplica-se o reajuste de 6% determinado pelo comunicado da diretoria a partir de 01/12/2026 para toda a linha de filme stretch, incluindo o automático [S1]. Portanto, o preço calculado é R$ 279,00 x 1,06 = R$ 295,74. Este valor é calculado a partir da tabela de novembro mais o comunicado de reajuste, não é tabela oficial vigente para dezembro [S1][S2].\n\nNão foi informado o estado de entrega, então o frete não foi calculado. Se informar a UF, posso calcular o frete e o total do pedido.",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 11223,
+     "entrada_cache": 8064,
+     "saida": 329,
+     "custo_usd": 0.0025970000000000003,
+     "chamadas": 2
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 5.8
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 8,
+   "categoria": "tabela + vigência (produto sem reajuste)",
+   "pergunta": "Qual o preço do saco de lixo 200 L preto para faturamento em dezembro de 2026?",
+   "resposta_esperada": "R$ 89,50 por pacote: o comunicado diz que os demais produtos (não stretch) não mudam; base é a tabela de novembro (a de dezembro não está na base).",
+   "deve_conter": [
+    "89,50"
+   ],
+   "nao_deve_conter": [
+    "94,87"
+   ],
+   "fontes_esperadas": [
+    "Comunicado_Reajuste.txt",
+    "Tabela_Precos_Nov2026.xlsx"
+   ],
+   "resultado": {
+    "pergunta": "Qual o preço do saco de lixo 200 L preto para faturamento em dezembro de 2026?",
+    "resposta": "O preço do saco de lixo 200 L preto para faturamento em dezembro de 2026 é R$ 89,50, conforme a tabela de preços de novembro de 2026, pois o comunicado da diretoria informa que o reajuste de 6% a partir de dezembro é aplicado somente na linha de filme stretch, e os demais produtos, como o saco de lixo, não têm alteração de preço [S2, S3]. \n\nPortanto, o valor oficial vigente para esse produto em dezembro é o da tabela de novembro, sem reajuste [S2, S3].",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S2",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     },
+     {
+      "id": "S3",
+      "doc": "Comunicado_Reajuste.txt",
+      "local": "linhas 1-16"
+     }
+    ],
+    "fontes_calculo": [],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 7 (seção 7. Guia técnico de produtos)"
+     },
+     {
+      "id": "S2",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     },
+     {
+      "id": "S3",
+      "doc": "Comunicado_Reajuste.txt",
+      "local": "linhas 1-16"
+     },
+     {
+      "id": "S4",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 3 (seção 2. Linha de produtos)"
+     },
+     {
+      "id": "S5",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 1: \"Qual o valor mínimo para fazer um pedido?\""
+     },
+     {
+      "id": "S6",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "sku": "SL-200-PT",
+         "quantidade": 1,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-12-04"
+      },
+      "resultado": {
+       "erro": "CÁLCULO BLOQUEADO: a tabela de preços está fora da validade na data de faturamento e há documentos posteriores vigentes (abaixo) que podem alterar esses preços. Leia-os e chame de novo informando OU 'reajuste' {pct, skus, fonte} para os itens reajustados, OU 'sem_reajuste' {motivo, fonte} citando o trecho que mantém o preço.",
+       "documentos_posteriores_vigentes": [
+        {
+         "fonte": "S3",
+         "documento": "Comunicado_Reajuste.txt",
+         "local": "linhas 1-16",
+         "texto": "[L1] De: Diretoria Comercial <diretoria@cordilheiraembalagens.com.br>\n[L2] Para: Time Comercial <comercial@cordilheiraembalagens.com.br>\n[L3] Data: 18/11/2026 09:12\n[L4] Assunto: Reajuste filme stretch a partir de dezembro\n[L6] Pessoal, bom dia.\n[L8] Por conta da alta da resina de PE nos últimos dois meses, vamos aplicar reajuste de 6% em toda a linha de filme stretch (manual e automático) a partir de 01/12/2026.\n[L10] Pedidos faturados até 30/11 mantêm o preço da tabela de novembro. Pedidos fechados em novembro mas faturados em dezembro já entram com o preço novo, então avisem os clientes que estão com pedido em negociação.\n[L12] Os demais produtos não mudam. A tabela de dezembro sai até o dia 28.\n[L14] Abraço,\n[L15] Ricardo Paiva\n[L16] Diretoria Comercial"
+        }
+       ]
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "O preço do saco de lixo 200 L preto para faturamento em dezembro de 2026 é R$ 89,50, conforme a tabela de preços de novembro de 2026, pois o comunicado da diretoria informa que o reajuste de 6% a partir de dezembro é aplicado somente na linha de filme stretch, e os demais produtos, como o saco de lixo, não têm alteração de preço [S2, S3]. \n\nPortanto, o valor oficial vigente para esse produto em dezembro é o da tabela de novembro, sem reajuste [S2, S3].",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 10095,
+     "entrada_cache": 7552,
+     "saida": 164,
+     "custo_usd": 0.002035,
+     "chamadas": 2
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 4.0
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 9,
+   "categoria": "tabela (frete)",
+   "pergunta": "Quanto fica o frete de um pedido de R$ 4.000,00, sem desconto, para entrega em São Paulo (SP)?",
+   "resposta_esperada": "R$ 100,00: 2,5% de R$ 4.000 = R$ 100 (maior que o mínimo de R$ 80). Não é CIF porque está abaixo de R$ 5.000 (Política §4 + aba Frete por UF, linha 2).",
+   "deve_conter": [
+    "100,00",
+    "2,5%"
+   ],
+   "fontes_esperadas": [
+    "Tabela_Precos_Nov2026.xlsx",
+    "Politica_Comercial_v3.docx"
+   ],
+   "resultado": {
+    "pergunta": "Quanto fica o frete de um pedido de R$ 4.000,00, sem desconto, para entrega em São Paulo (SP)?",
+    "resposta": "O frete para um pedido de R$ 4.000,00 com entrega em São Paulo (SP) fica em R$ 100,00. O prazo de entrega para SP é de 1 a 3 dias úteis, considerando a região (Grande São Paulo ou Interior de SP) e o lead time do produto, conforme a tabela vigente [S2][S7].\n\nDetalhes do cálculo: O frete é cobrado conforme a tabela de frete por UF, que indica 2,5% sobre o valor do pedido para SP, com mínimo de R$ 80,00. No caso, 2,5% de R$ 4.000,00 é R$ 100,00, que é maior que o mínimo, portanto o frete é R$ 100,00 [S1][S7].\n\nNão há frete CIF para pedidos abaixo de R$ 5.000,00 em SP, então o frete é cobrado normalmente [S1]. Não foi aplicado desconto no pedido conforme informado.",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S2",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5 (seção 5. Prazos de entrega) [transcrição OCR]"
+     },
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Frete por UF, linha 2"
+     },
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 4. Frete"
+     }
+    ],
+    "fontes_calculo": [],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 4. Frete"
+     },
+     {
+      "id": "S2",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5 (seção 5. Prazos de entrega) [transcrição OCR]"
+     },
+     {
+      "id": "S3",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 3: \"O frete é grátis?\""
+     },
+     {
+      "id": "S4",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 3. Descontos por volume"
+     },
+     {
+      "id": "S5",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     },
+     {
+      "id": "S6",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 1: \"Qual o valor mínimo para fazer um pedido?\""
+     },
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Frete por UF, linha 2"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "consultar_tabela",
+      "argumentos": {
+       "tabela": "Frete por UF",
+       "coluna": "UF",
+       "valor": "SP"
+      },
+      "resultado": {
+       "documento": "Tabela_Precos_Nov2026.xlsx",
+       "tabela": "Frete por UF",
+       "situacao_documento": "validade 01/11/2026 a 30/11/2026",
+       "observacoes": [
+        "linha 17: Estados não listados: consultar o comercial. Frete calculado sobre o valor sem impostos; vale o maior entre o percentual e o mínimo."
+       ],
+       "linhas": [
+        {
+         "fonte": "S7",
+         "ref": "aba Frete por UF, linha 2",
+         "dados": "UF: SP; Região: Sudeste; Frete (% sobre o pedido): 2,5; Frete mínimo (R$): 80"
+        }
+       ]
+      }
+     },
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "valor": 4000,
+         "reajuste_pct": 0
+        }
+       ],
+       "uf": "SP",
+       "data_faturamento": "2026-12-04"
+      },
+      "resultado": {
+       "data_faturamento": "2026-12-04",
+       "tabela_de_precos_usada": null,
+       "itens": [
+        {
+         "sku": "valor informado",
+         "quantidade": "1",
+         "preco_base": "R$ 4.000,00",
+         "reajuste": "nenhum",
+         "preco_unitario": "R$ 4.000,00",
+         "total": "R$ 4.000,00"
+        }
+       ],
+       "subtotal": "R$ 4.000,00",
+       "desconto": "nenhum 0% = R$ 0,00",
+       "valor_mercadoria": "R$ 4.000,00",
+       "frete": {
+        "modalidade": "cobrado",
+        "valor": "R$ 100,00"
+       },
+       "total": "R$ 4.100,00",
+       "memoria_de_calculo": [
+        "valor informado: 1 x R$ 4.000,00 = R$ 4.000,00",
+        "Frete: 2,5% x R$ 4.000,00 = R$ 100,00; mínimo R$ 80,00; vale o maior: R$ 100,00"
+       ],
+       "premissas": [],
+       "alertas": [],
+       "fontes_das_linhas_de_tabela": [
+        "S7"
+       ]
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "O frete para um pedido de R$ 4.000,00 com entrega em São Paulo (SP) fica em R$ 100,00. O prazo de entrega para SP é de 1 a 3 dias úteis, considerando a região (Grande São Paulo ou Interior de SP) e o lead time do produto, conforme a tabela vigente [S2][S7].\n\nDetalhes do cálculo: O frete é cobrado conforme a tabela de frete por UF, que indica 2,5% sobre o valor do pedido para SP, com mínimo de R$ 80,00. No caso, 2,5% de R$ 4.000,00 é R$ 100,00, que é maior que o mínimo, portanto o frete é R$ 100,00 [S1][S7].\n\nNão há frete CIF para pedidos abaixo de R$ 5.000,00 em SP, então o frete é cobrado normalmente [S1]. Não foi aplicado desconto no pedido conforme informado.",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 11161,
+     "entrada_cache": 8832,
+     "saida": 283,
+     "custo_usd": 0.002268,
+     "chamadas": 3
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 6.9
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 10,
+   "categoria": "cruzada (Política x planilha x FAQ)",
+   "pergunta": "Um cliente do Espírito Santo vai fazer um pedido de R$ 8.000,00. O frete é grátis?",
+   "resposta_esperada": "Não. ES não está na lista de CIF a partir de R$ 5.000 (SP, RJ, MG, PR, SC, RS); para os demais estados o CIF é a partir de R$ 15.000. Frete cobrado: 4% x 8.000 = R$ 320,00 (mínimo R$ 180). O FAQ (Sudeste acima de R$ 3.000) está desatualizado.",
+   "deve_conter": [
+    "320,00",
+    "15\\.000"
+   ],
+   "fontes_esperadas": [
+    "Politica_Comercial_v3.docx",
+    "Tabela_Precos_Nov2026.xlsx"
+   ],
+   "resultado": {
+    "pergunta": "Um cliente do Espírito Santo vai fazer um pedido de R$ 8.000,00. O frete é grátis?",
+    "resposta": "O frete para um pedido de R$ 8.000,00 com entrega no Espírito Santo é de R$ 320,00, não é grátis. O frete é cobrado conforme a tabela vigente, que indica 4% sobre o valor do pedido, com mínimo de R$ 180,00, e neste caso o valor maior prevalece [S4][S7]. \n\nResumo do cálculo:\n- Valor do pedido: R$ 8.000,00\n- Desconto por volume: nenhum, pois o pedido é menor que R$ 10.000,00 [S5]\n- Frete: 4% de R$ 8.000,00 = R$ 320,00 (maior que o mínimo de R$ 180,00) [S7]\n- Total do pedido com frete: R$ 8.320,00\n\nPortanto, o frete não é grátis para ES neste pedido [S4][S7].",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S4",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 4. Frete"
+     },
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Frete por UF, linha 5"
+     },
+     {
+      "id": "S5",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 3. Descontos por volume"
+     }
+    ],
+    "fontes_calculo": [],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 3: \"O frete é grátis?\""
+     },
+     {
+      "id": "S2",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 1: \"Qual o valor mínimo para fazer um pedido?\""
+     },
+     {
+      "id": "S3",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 4 (seção 3. Como o cliente faz um pedido; 4. Cadastro de cliente novo)"
+     },
+     {
+      "id": "S4",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 4. Frete"
+     },
+     {
+      "id": "S5",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 3. Descontos por volume"
+     },
+     {
+      "id": "S6",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     },
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Frete por UF, linha 5"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "consultar_tabela",
+      "argumentos": {
+       "tabela": "Frete por UF",
+       "coluna": "UF",
+       "valor": "ES"
+      },
+      "resultado": {
+       "documento": "Tabela_Precos_Nov2026.xlsx",
+       "tabela": "Frete por UF",
+       "situacao_documento": "validade 01/11/2026 a 30/11/2026",
+       "observacoes": [
+        "linha 17: Estados não listados: consultar o comercial. Frete calculado sobre o valor sem impostos; vale o maior entre o percentual e o mínimo."
+       ],
+       "linhas": [
+        {
+         "fonte": "S7",
+         "ref": "aba Frete por UF, linha 5",
+         "dados": "UF: ES; Região: Sudeste; Frete (% sobre o pedido): 4; Frete mínimo (R$): 180"
+        }
+       ]
+      }
+     },
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "valor": 8000
+        }
+       ],
+       "data_faturamento": "2026-12-04",
+       "uf": "ES",
+       "desconto_volume": {
+        "faixas": [
+         {
+          "minimo": 10000,
+          "maximo": 19999.99,
+          "pct": 2
+         },
+         {
+          "minimo": 20000,
+          "maximo": 49999.99,
+          "pct": 4
+         },
+         {
+          "minimo": 50000,
+          "pct": 6
+         }
+        ],
+        "fonte": "S5"
+       },
+       "fonte": "S5"
+      },
+      "resultado": {
+       "erro": "Argumentos inválidos para calcular_orcamento: Ferramentas.calcular_orcamento() got an unexpected keyword argument 'fonte'"
+      }
+     },
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "valor": 8000,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-12-04",
+       "uf": "ES",
+       "desconto_volume": {
+        "faixas": [
+         {
+          "minimo": 10000,
+          "maximo": 19999.99,
+          "pct": 2
+         },
+         {
+          "minimo": 20000,
+          "maximo": 49999.99,
+          "pct": 4
+         },
+         {
+          "minimo": 50000,
+          "pct": 6
+         }
+        ],
+        "fonte": "S5"
+       }
+      },
+      "resultado": {
+       "data_faturamento": "2026-12-04",
+       "tabela_de_precos_usada": null,
+       "itens": [
+        {
+         "sku": "valor informado",
+         "quantidade": "1",
+         "preco_base": "R$ 8.000,00",
+         "reajuste": "nenhum",
+         "preco_unitario": "R$ 8.000,00",
+         "total": "R$ 8.000,00"
+        }
+       ],
+       "subtotal": "R$ 8.000,00",
+       "desconto": "nenhum 0% = R$ 0,00",
+       "valor_mercadoria": "R$ 8.000,00",
+       "frete": {
+        "modalidade": "cobrado",
+        "valor": "R$ 320,00"
+       },
+       "total": "R$ 8.320,00",
+       "memoria_de_calculo": [
+        "valor informado: 1 x R$ 8.000,00 = R$ 8.000,00",
+        "Subtotal R$ 8.000,00 fora das faixas de desconto por volume",
+        "Frete: 4% x R$ 8.000,00 = R$ 320,00; mínimo R$ 180,00; vale o maior: R$ 320,00"
+       ],
+       "premissas": [],
+       "alertas": [],
+       "fontes_das_linhas_de_tabela": [
+        "S7"
+       ]
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "O frete para um pedido de R$ 8.000,00 com entrega no Espírito Santo não é grátis. O Espírito Santo está na região Sudeste, mas o frete grátis é para pedidos acima de R$ 3.000,00 apenas conforme FAQ de 2025, que está desatualizado frente à Política Comercial vigente. Pela Política Comercial atual, o frete CIF é grátis para pedidos a partir de R$ 5.000,00 apenas em SP, RJ, MG, PR, SC e RS, não incluindo ES [S4]. Portanto, o frete será cobrado conforme a tabela de frete vigente.\n\nSegundo a tabela de frete válida de 01/11/2026 a 30/11/2026 (informação histórica), para ES o frete é 4% sobre o pedido, com frete mínimo de R$ 180,00 [S7]. Como 4% de R$ 8.000,00 é R$ 320,00, o frete será R$ 320,00.\n\nResumo:\n- Pedido: R$ 8.000,00\n- UF: ES (Sudeste)\n- Frete: R$ 320,00 (4% do pedido, maior que o mínimo de R$ 180,00)\n- Frete grátis: não se aplica para ES segundo a Política Comercial vigente [S4][S7].\n\nNão considerei desconto por volume pois o pedido é menor que R$ 10.000,00 [S5]. Se desejar, posso calcular o prazo de entrega.",
+      "problemas": [
+       "números sem respaldo nas fontes/ferramentas: 320"
+      ]
+     },
+     {
+      "tentativa": 2,
+      "resposta": "O frete para um pedido de R$ 8.000,00 com entrega no Espírito Santo é de R$ 320,00, não é grátis. O frete é cobrado conforme a tabela vigente, que indica 4% sobre o valor do pedido, com mínimo de R$ 180,00, e neste caso o valor maior prevalece [S4][S7]. \n\nResumo do cálculo:\n- Valor do pedido: R$ 8.000,00\n- Desconto por volume: nenhum, pois o pedido é menor que R$ 10.000,00 [S5]\n- Frete: 4% de R$ 8.000,00 = R$ 320,00 (maior que o mínimo de R$ 180,00) [S7]\n- Total do pedido com frete: R$ 8.320,00\n\nPortanto, o frete não é grátis para ES neste pedido [S4][S7].",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 17541,
+     "entrada_cache": 14336,
+     "saida": 783,
+     "custo_usd": 0.003968,
+     "chamadas": 4
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 19.2
+   },
+   "falhas_automaticas": [
+    "faltou /15\\.000/"
+   ]
+  },
+  {
+   "id": 11,
+   "categoria": "cruzada (descontos não cumulativos)",
+   "pergunta": "Um pedido de R$ 25.000,00 será pago via PIX. Qual desconto devo aplicar?",
+   "resposta_esperada": "4% por volume (R$ 1.000,00), pois é maior que os 2% do PIX e os descontos não são cumulativos (Política §2 e §3). Valor: R$ 24.000,00.",
+   "deve_conter": [
+    "4%",
+    "1\\.000,00|24\\.000,00",
+    "cumulativ"
+   ],
+   "nao_deve_conter": [
+    "1\\.500,00",
+    "6% de desconto"
+   ],
+   "fontes_esperadas": [
+    "Politica_Comercial_v3.docx"
+   ],
+   "resultado": {
+    "pergunta": "Um pedido de R$ 25.000,00 será pago via PIX. Qual desconto devo aplicar?",
+    "resposta": "O desconto a ser aplicado no pedido de R$ 25.000,00 pago via PIX é de 4%, referente ao desconto por volume. O desconto por pagamento antecipado via PIX é de 2%, mas como os descontos não são cumulativos, vale o maior, que é o de volume [S1][S2]. \n\nDetalhes: O pedido de R$ 25.000,00 enquadra-se na faixa de desconto por volume de 4% (para pedidos entre R$ 20.000,00 e R$ 49.999,99) [S2]. O desconto por pagamento antecipado via PIX é de 2% [S1]. Como os descontos não se acumulam, aplica-se o maior desconto, que é 4%. \n\nNão foi informado o estado para cálculo do frete, então o valor total considerado é R$ 24.000,00 após desconto, sem frete incluso.",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     },
+     {
+      "id": "S2",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 3. Descontos por volume"
+     }
+    ],
+    "fontes_calculo": [],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     },
+     {
+      "id": "S2",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 3. Descontos por volume"
+     },
+     {
+      "id": "S3",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 1: \"Qual o valor mínimo para fazer um pedido?\""
+     },
+     {
+      "id": "S4",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 4: \"Quais as formas de pagamento?\""
+     },
+     {
+      "id": "S5",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 1. Pedido mínimo"
+     },
+     {
+      "id": "S6",
+      "doc": "Comunicado_Reajuste.txt",
+      "local": "linhas 1-16"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "valor": 25000,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-12-04",
+       "desconto_volume": {
+        "faixas": [
+         {
+          "minimo": 20000,
+          "maximo": 49999.99,
+          "pct": 4
+         },
+         {
+          "minimo": 50000,
+          "pct": 6
+         },
+         {
+          "minimo": 10000,
+          "maximo": 19999.99,
+          "pct": 2
+         }
+        ],
+        "fonte": "S2"
+       },
+       "desconto_antecipado": {
+        "pct": 2,
+        "fonte": "S1"
+       }
+      },
+      "resultado": {
+       "data_faturamento": "2026-12-04",
+       "tabela_de_precos_usada": null,
+       "itens": [
+        {
+         "sku": "valor informado",
+         "quantidade": "1",
+         "preco_base": "R$ 25.000,00",
+         "reajuste": "nenhum",
+         "preco_unitario": "R$ 25.000,00",
+         "total": "R$ 25.000,00"
+        }
+       ],
+       "subtotal": "R$ 25.000,00",
+       "desconto": "volume 4% = R$ 1.000,00",
+       "valor_mercadoria": "R$ 24.000,00",
+       "frete": {
+        "modalidade": "não calculado (UF não informada)",
+        "valor": null
+       },
+       "total": "R$ 24.000,00",
+       "memoria_de_calculo": [
+        "valor informado: 1 x R$ 25.000,00 = R$ 25.000,00",
+        "Descontos não cumulativos: volume 4%, pagamento antecipado 2% -> vale o maior (4%)",
+        "Desconto volume 4% sobre R$ 25.000,00 = R$ 1.000,00"
+       ],
+       "premissas": [],
+       "alertas": [],
+       "fontes_das_linhas_de_tabela": []
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "O desconto a ser aplicado no pedido de R$ 25.000,00 pago via PIX é de 4%, referente ao desconto por volume. O desconto por pagamento antecipado via PIX é de 2%, mas como os descontos não são cumulativos, vale o maior, que é o de volume [S1][S2]. \n\nDetalhes: O pedido de R$ 25.000,00 enquadra-se na faixa de desconto por volume de 4% (para pedidos entre R$ 20.000,00 e R$ 49.999,99) [S2]. O desconto por pagamento antecipado via PIX é de 2% [S1]. Como os descontos não se acumulam, aplica-se o maior desconto, que é 4%. \n\nNão foi informado o estado para cálculo do frete, então o valor total considerado é R$ 24.000,00 após desconto, sem frete incluso.",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 7014,
+     "entrada_cache": 5120,
+     "saida": 307,
+     "custo_usd": 0.001761,
+     "chamadas": 2
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 6.8
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 12,
+   "categoria": "cruzada (descontos não cumulativos, empate)",
+   "pergunta": "Um pedido de R$ 12.000,00 pago via PIX pode somar o desconto de volume com o desconto do pagamento antecipado?",
+   "resposta_esperada": "Não. Os descontos não são cumulativos; ambos são 2%, então aplica-se 2% uma única vez: R$ 240,00.",
+   "deve_conter": [
+    "240,00|11\\.760,00",
+    "cumulativ"
+   ],
+   "nao_deve_conter": [
+    "480,00"
+   ],
+   "fontes_esperadas": [
+    "Politica_Comercial_v3.docx"
+   ],
+   "resultado": {
+    "pergunta": "Um pedido de R$ 12.000,00 pago via PIX pode somar o desconto de volume com o desconto do pagamento antecipado?",
+    "resposta": "Não, o pedido de R$ 12.000,00 pago via PIX não pode somar o desconto de volume com o desconto do pagamento antecipado, pois esses descontos não são cumulativos. Como ambos são de 2%, vale o maior, que é 2% de desconto sobre o valor do pedido, resultando em R$ 240,00 de desconto. O valor final do pedido com desconto será R$ 11.760,00, sem considerar frete, pois a UF de entrega não foi informada para cálculo do frete [S1][S2].",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 3. Descontos por volume"
+     },
+     {
+      "id": "S2",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     }
+    ],
+    "fontes_calculo": [],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 3. Descontos por volume"
+     },
+     {
+      "id": "S2",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     },
+     {
+      "id": "S3",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 4 (seção 3. Como o cliente faz um pedido; 4. Cadastro de cliente novo)"
+     },
+     {
+      "id": "S4",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 4: \"Quais as formas de pagamento?\""
+     },
+     {
+      "id": "S5",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 4. Frete"
+     },
+     {
+      "id": "S6",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 8 (seção 8. Escalonamento e boas práticas; 9. Glossário)"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "valor": 12000,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-12-04",
+       "desconto_volume": {
+        "faixas": [
+         {
+          "minimo": 10000,
+          "maximo": 19999.99,
+          "pct": 2
+         },
+         {
+          "minimo": 20000,
+          "maximo": 49999.99,
+          "pct": 4
+         },
+         {
+          "minimo": 50000,
+          "pct": 6
+         }
+        ],
+        "fonte": "S1"
+       },
+       "desconto_antecipado": {
+        "pct": 2,
+        "fonte": "S2"
+       }
+      },
+      "resultado": {
+       "data_faturamento": "2026-12-04",
+       "tabela_de_precos_usada": null,
+       "itens": [
+        {
+         "sku": "valor informado",
+         "quantidade": "1",
+         "preco_base": "R$ 12.000,00",
+         "reajuste": "nenhum",
+         "preco_unitario": "R$ 12.000,00",
+         "total": "R$ 12.000,00"
+        }
+       ],
+       "subtotal": "R$ 12.000,00",
+       "desconto": "volume 2% = R$ 240,00",
+       "valor_mercadoria": "R$ 11.760,00",
+       "frete": {
+        "modalidade": "não calculado (UF não informada)",
+        "valor": null
+       },
+       "total": "R$ 11.760,00",
+       "memoria_de_calculo": [
+        "valor informado: 1 x R$ 12.000,00 = R$ 12.000,00",
+        "Descontos não cumulativos: volume 2%, pagamento antecipado 2% -> vale o maior (2%) (empate)",
+        "Desconto volume 2% sobre R$ 12.000,00 = R$ 240,00"
+       ],
+       "premissas": [],
+       "alertas": [],
+       "fontes_das_linhas_de_tabela": []
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "Não, o pedido de R$ 12.000,00 pago via PIX não pode somar o desconto de volume com o desconto do pagamento antecipado, pois esses descontos não são cumulativos. Como ambos são de 2%, vale o maior, que é 2% de desconto sobre o valor do pedido, resultando em R$ 240,00 de desconto. O valor final do pedido com desconto será R$ 11.760,00, sem considerar frete, pois a UF de entrega não foi informada para cálculo do frete [S1][S2].",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 8591,
+     "entrada_cache": 5888,
+     "saida": 234,
+     "custo_usd": 0.0020440000000000002,
+     "chamadas": 2
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 5.3
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 13,
+   "categoria": "cruzada (estoque + lead time + OCR)",
+   "pergunta": "Qual o prazo de entrega da sacola 40x50 (SC-4050) para um cliente em Recife (PE), com base na tabela de novembro de 2026?",
+   "resposta_esperada": "27 a 30 dias úteis: lead time de 20 dias úteis (item sem estoque na tabela de nov/2026) + 7 a 10 dias úteis de transporte para o Nordeste (Manual p. 5, transcrição OCR). Estoque conforme a tabela de novembro, não confirma disponibilidade atual.",
+   "deve_conter": [
+    "27 a 30",
+    "20"
+   ],
+   "fontes_esperadas": [
+    "Manual_Atendimento_Cordilheira.pdf",
+    "Tabela_Precos_Nov2026.xlsx"
+   ],
+   "resultado": {
+    "pergunta": "Qual o prazo de entrega da sacola 40x50 (SC-4050) para um cliente em Recife (PE), com base na tabela de novembro de 2026?",
+    "resposta": "O prazo de entrega da sacola 40x50 (SKU SC-4050) para Recife (PE) é de 27 a 30 dias úteis, considerando o lead time de 20 dias úteis por falta de estoque somado ao prazo de transporte de 7 a 10 dias úteis para a região Nordeste, conforme a tabela de novembro de 2026 [S1, S6]. \n\nO preço unitário da sacola 40x50 na tabela de novembro de 2026 é R$ 21,40, sem reajuste aplicado, totalizando R$ 21,40 para 1 pacote, conforme a tabela vigente de 01/11/2026 a 30/11/2026 [S1]. \n\nO prazo foi calculado a partir do faturamento, que só ocorre após a chegada do material em estoque [S1]. \n\nNão foi possível calcular o valor do frete pois a UF não foi informada para o cálculo, mas Recife (PE) está na região Nordeste, onde o frete CIF é a partir de R$ 15.000,00 segundo a política comercial vigente [S5].",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S1",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     },
+     {
+      "id": "S6",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5 (seção 5. Prazos de entrega) [transcrição OCR]"
+     },
+     {
+      "id": "S5",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 4. Frete"
+     }
+    ],
+    "fontes_calculo": [
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 10"
+     }
+    ],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     },
+     {
+      "id": "S2",
+      "doc": "Comunicado_Reajuste.txt",
+      "local": "linhas 1-16"
+     },
+     {
+      "id": "S3",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 7 (seção 7. Guia técnico de produtos)"
+     },
+     {
+      "id": "S4",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 3 (seção 2. Linha de produtos)"
+     },
+     {
+      "id": "S5",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 4. Frete"
+     },
+     {
+      "id": "S6",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5 (seção 5. Prazos de entrega) [transcrição OCR]"
+     },
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 10"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_prazo",
+      "argumentos": {
+       "transporte_min": 7,
+       "transporte_max": 10,
+       "fonte": "S6",
+       "sku": "SC-4050",
+       "data_faturamento": "2026-11-15"
+      },
+      "resultado": {
+       "prazo_dias_uteis": "27 a 30",
+       "memoria_de_calculo": "lead time 20 + transporte 7 a 10 dias úteis = 27 a 30 dias úteis",
+       "conta_a_partir_de": "faturamento (que só ocorre após a chegada do material)",
+       "alertas": [
+        "Situação de estoque conforme Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026): 'Não'. Isso NÃO confirma a disponibilidade atual."
+       ],
+       "fontes_das_linhas_de_tabela": [
+        "S7"
+       ]
+      }
+     },
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "sku": "SC-4050",
+         "quantidade": 1,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-11-15"
+      },
+      "resultado": {
+       "data_faturamento": "2026-11-15",
+       "tabela_de_precos_usada": "Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026)",
+       "itens": [
+        {
+         "sku": "SC-4050",
+         "quantidade": "1",
+         "preco_base": "R$ 21,40",
+         "reajuste": "nenhum",
+         "preco_unitario": "R$ 21,40",
+         "total": "R$ 21,40"
+        }
+       ],
+       "subtotal": "R$ 21,40",
+       "desconto": "nenhum 0% = R$ 0,00",
+       "valor_mercadoria": "R$ 21,40",
+       "frete": {
+        "modalidade": "não calculado (UF não informada)",
+        "valor": null
+       },
+       "total": "R$ 21,40",
+       "memoria_de_calculo": [
+        "SC-4050: 1 x R$ 21,40 = R$ 21,40"
+       ],
+       "premissas": [],
+       "alertas": [],
+       "fontes_das_linhas_de_tabela": [
+        "S7"
+       ]
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "O prazo de entrega da sacola 40x50 (SKU SC-4050) para Recife (PE) é de 27 a 30 dias úteis, considerando o lead time de 20 dias úteis por falta de estoque somado ao prazo de transporte de 7 a 10 dias úteis para a região Nordeste, conforme a tabela de novembro de 2026 [S1, S6]. \n\nO preço unitário da sacola 40x50 na tabela de novembro de 2026 é R$ 21,40, sem reajuste aplicado, totalizando R$ 21,40 para 1 pacote, conforme a tabela vigente de 01/11/2026 a 30/11/2026 [S1]. \n\nO prazo foi calculado a partir do faturamento, que só ocorre após a chegada do material em estoque [S1]. \n\nNão foi possível calcular o valor do frete pois a UF não foi informada para o cálculo, mas Recife (PE) está na região Nordeste, onde o frete CIF é a partir de R$ 15.000,00 segundo a política comercial vigente [S5].",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 10638,
+     "entrada_cache": 6912,
+     "saida": 343,
+     "custo_usd": 0.002731,
+     "chamadas": 2
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 6.2
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 14,
+   "categoria": "cruzada (estoque + lead time + OCR)",
+   "pergunta": "Qual o prazo de entrega da bobina tubular BT-PE-600 para um cliente em Guarulhos (Grande São Paulo), com base na tabela de novembro de 2026?",
+   "resposta_esperada": "16 a 17 dias úteis: lead time de 15 dias úteis + 1 a 2 dias úteis (Grande São Paulo).",
+   "deve_conter": [
+    "16 a 17",
+    "15"
+   ],
+   "fontes_esperadas": [
+    "Manual_Atendimento_Cordilheira.pdf",
+    "Tabela_Precos_Nov2026.xlsx"
+   ],
+   "resultado": {
+    "pergunta": "Qual o prazo de entrega da bobina tubular BT-PE-600 para um cliente em Guarulhos (Grande São Paulo), com base na tabela de novembro de 2026?",
+    "resposta": "O prazo de entrega da bobina tubular BT-PE-600 para um cliente em Guarulhos (Grande São Paulo), com base na tabela de preços de novembro de 2026, é de 16 a 17 dias úteis. Esse prazo considera o lead time do produto de 15 dias úteis, pois está sem estoque na tabela, somado ao prazo de transporte para Grande São Paulo de 1 a 2 dias úteis [S1][S4].\n\nO preço unitário da bobina tubular BT-PE-600 na tabela de novembro de 2026 é R$ 312,00, sem reajuste aplicado, totalizando R$ 312,00 para uma unidade [S4]. \n\nO prazo começa a contar a partir do faturamento, que só ocorre após a chegada do material, conforme a tabela vigente de novembro de 2026 [S1][S4]. A disponibilidade atual não está confirmada, pois o produto está sem estoque na tabela [S4].",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S1",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5 (seção 5. Prazos de entrega) [transcrição OCR]"
+     },
+     {
+      "id": "S4",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     }
+    ],
+    "fontes_calculo": [
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 13"
+     }
+    ],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5 (seção 5. Prazos de entrega) [transcrição OCR]"
+     },
+     {
+      "id": "S2",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 7 (seção 7. Guia técnico de produtos)"
+     },
+     {
+      "id": "S3",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 4. Frete"
+     },
+     {
+      "id": "S4",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     },
+     {
+      "id": "S5",
+      "doc": "Comunicado_Reajuste.txt",
+      "local": "linhas 1-16"
+     },
+     {
+      "id": "S6",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 3 (seção 2. Linha de produtos)"
+     },
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 13"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_prazo",
+      "argumentos": {
+       "transporte_min": 1,
+       "transporte_max": 2,
+       "fonte": "S1",
+       "sku": "BT-PE-600",
+       "data_faturamento": "2026-11-15"
+      },
+      "resultado": {
+       "prazo_dias_uteis": "16 a 17",
+       "memoria_de_calculo": "lead time 15 + transporte 1 a 2 dias úteis = 16 a 17 dias úteis",
+       "conta_a_partir_de": "faturamento (que só ocorre após a chegada do material)",
+       "alertas": [
+        "Situação de estoque conforme Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026): 'Não'. Isso NÃO confirma a disponibilidade atual."
+       ],
+       "fontes_das_linhas_de_tabela": [
+        "S7"
+       ]
+      }
+     },
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "sku": "BT-PE-600",
+         "quantidade": 1,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-11-15"
+      },
+      "resultado": {
+       "data_faturamento": "2026-11-15",
+       "tabela_de_precos_usada": "Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026)",
+       "itens": [
+        {
+         "sku": "BT-PE-600",
+         "quantidade": "1",
+         "preco_base": "R$ 312,00",
+         "reajuste": "nenhum",
+         "preco_unitario": "R$ 312,00",
+         "total": "R$ 312,00"
+        }
+       ],
+       "subtotal": "R$ 312,00",
+       "desconto": "nenhum 0% = R$ 0,00",
+       "valor_mercadoria": "R$ 312,00",
+       "frete": {
+        "modalidade": "não calculado (UF não informada)",
+        "valor": null
+       },
+       "total": "R$ 312,00",
+       "memoria_de_calculo": [
+        "BT-PE-600: 1 x R$ 312,00 = R$ 312,00"
+       ],
+       "premissas": [],
+       "alertas": [],
+       "fontes_das_linhas_de_tabela": [
+        "S7"
+       ]
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "O prazo de entrega da bobina tubular BT-PE-600 para um cliente em Guarulhos (Grande São Paulo), com base na tabela de preços de novembro de 2026, é de 16 a 17 dias úteis. Esse prazo considera o lead time do produto de 15 dias úteis, pois está sem estoque na tabela, somado ao prazo de transporte para Grande São Paulo de 1 a 2 dias úteis [S1][S4].\n\nO preço unitário da bobina tubular BT-PE-600 na tabela de novembro de 2026 é R$ 312,00, sem reajuste aplicado, totalizando R$ 312,00 para uma unidade [S4]. \n\nO prazo começa a contar a partir do faturamento, que só ocorre após a chegada do material, conforme a tabela vigente de novembro de 2026 [S1][S4]. A disponibilidade atual não está confirmada, pois o produto está sem estoque na tabela [S4].",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 10642,
+     "entrada_cache": 6912,
+     "saida": 312,
+     "custo_usd": 0.002683,
+     "chamadas": 2
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 5.9
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 15,
+   "categoria": "cruzada (condição de pagamento)",
+   "pergunta": "Um cliente com cadastro aprovado quer pagar um pedido de R$ 4.000,00 em boleto 28/56/84 dias. Pode?",
+   "resposta_esperada": "Não: boleto 28/56/84 exige pedido a partir de R$ 5.000,00. Alternativas: boleto 28 dias, PIX/antecipado (2%) ou cartão em até 3x.",
+   "deve_conter": [
+    "5\\.000",
+    "não"
+   ],
+   "fontes_esperadas": [
+    "Politica_Comercial_v3.docx"
+   ],
+   "resultado": {
+    "pergunta": "Um cliente com cadastro aprovado quer pagar um pedido de R$ 4.000,00 em boleto 28/56/84 dias. Pode?",
+    "resposta": "Não, o cliente não pode pagar um pedido de R$ 4.000,00 em boleto 28/56/84 dias, pois essa condição exige pedido a partir de R$ 5.000,00 e cadastro aprovado [S1]. \n\nDetalhes: \n- O pedido de R$ 4.000,00 não alcança o mínimo de R$ 5.000,00 para boleto em 28/56/84 dias [S1]. \n- O cliente tem cadastro aprovado, o que é requisito para essa forma de pagamento [S1]. \n- O valor do pedido foi considerado R$ 4.000,00 conforme informado, sem desconto ou reajuste, totalizando R$ 4.000,00 [cálculo]. \n\nPortanto, para boleto 28/56/84 dias, o pedido deve ser no mínimo R$ 5.000,00 [S1].",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     }
+    ],
+    "fontes_calculo": [],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     },
+     {
+      "id": "S2",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 4 (seção 3. Como o cliente faz um pedido; 4. Cadastro de cliente novo)"
+     },
+     {
+      "id": "S3",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 4: \"Quais as formas de pagamento?\""
+     },
+     {
+      "id": "S4",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 1: \"Qual o valor mínimo para fazer um pedido?\""
+     },
+     {
+      "id": "S5",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 3. Descontos por volume"
+     },
+     {
+      "id": "S6",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 4. Frete"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "valor": 4000,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-12-04"
+      },
+      "resultado": {
+       "data_faturamento": "2026-12-04",
+       "tabela_de_precos_usada": null,
+       "itens": [
+        {
+         "sku": "valor informado",
+         "quantidade": "1",
+         "preco_base": "R$ 4.000,00",
+         "reajuste": "nenhum",
+         "preco_unitario": "R$ 4.000,00",
+         "total": "R$ 4.000,00"
+        }
+       ],
+       "subtotal": "R$ 4.000,00",
+       "desconto": "nenhum 0% = R$ 0,00",
+       "valor_mercadoria": "R$ 4.000,00",
+       "frete": {
+        "modalidade": "não calculado (UF não informada)",
+        "valor": null
+       },
+       "total": "R$ 4.000,00",
+       "memoria_de_calculo": [
+        "valor informado: 1 x R$ 4.000,00 = R$ 4.000,00"
+       ],
+       "premissas": [],
+       "alertas": [],
+       "fontes_das_linhas_de_tabela": []
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "Não, o cliente não pode pagar um pedido de R$ 4.000,00 em boleto 28/56/84 dias, pois essa condição exige pedido a partir de R$ 5.000,00 e cadastro aprovado [S1]. \n\nDetalhes: \n- O pedido de R$ 4.000,00 não alcança o mínimo de R$ 5.000,00 para boleto em 28/56/84 dias [S1]. \n- O cliente tem cadastro aprovado, o que é requisito para essa forma de pagamento [S1]. \n- O valor do pedido foi considerado R$ 4.000,00 conforme informado, sem desconto ou reajuste, totalizando R$ 4.000,00 [cálculo]. \n\nPortanto, para boleto 28/56/84 dias, o pedido deve ser no mínimo R$ 5.000,00 [S1].",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 7672,
+     "entrada_cache": 5376,
+     "saida": 225,
+     "custo_usd": 0.001816,
+     "chamadas": 2
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 5.0
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 16,
+   "categoria": "cruzada (cliente novo)",
+   "pergunta": "Um cliente novo quer pagar o primeiro pedido, de R$ 12.000,00, no cartão de crédito em 3x. É possível?",
+   "resposta_esperada": "Não. O primeiro pedido de cliente novo é sempre com pagamento antecipado; além disso, o cartão em 3x só vale para pedidos de até R$ 10.000,00.",
+   "deve_conter": [
+    "antecipad",
+    "10\\.000"
+   ],
+   "fontes_esperadas": [
+    "Politica_Comercial_v3.docx"
+   ],
+   "resultado": {
+    "pergunta": "Um cliente novo quer pagar o primeiro pedido, de R$ 12.000,00, no cartão de crédito em 3x. É possível?",
+    "resposta": "Não é possível pagar o primeiro pedido de cliente novo de R$ 12.000,00 no cartão de crédito em 3x. A Política Comercial determina que o primeiro pedido de cliente novo deve ser pago sempre antecipadamente, independentemente do valor [S1]. \n\nO valor do pedido informado é R$ 12.000,00, sem desconto aplicado, e o frete não foi calculado por falta da UF de entrega [S1]. \n\nNão encontrei tabela específica de condições de pagamento para confirmar parcelamento, mas a regra do primeiro pedido prevalece por ser específica e vigente [S1].",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     }
+    ],
+    "fontes_calculo": [],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     },
+     {
+      "id": "S2",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 4 (seção 3. Como o cliente faz um pedido; 4. Cadastro de cliente novo)"
+     },
+     {
+      "id": "S3",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 4: \"Quais as formas de pagamento?\""
+     },
+     {
+      "id": "S4",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 1: \"Qual o valor mínimo para fazer um pedido?\""
+     },
+     {
+      "id": "S5",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 1. Pedido mínimo"
+     },
+     {
+      "id": "S6",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 3 (seção 2. Linha de produtos)"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "valor": 12000,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-12-04"
+      },
+      "resultado": {
+       "data_faturamento": "2026-12-04",
+       "tabela_de_precos_usada": null,
+       "itens": [
+        {
+         "sku": "valor informado",
+         "quantidade": "1",
+         "preco_base": "R$ 12.000,00",
+         "reajuste": "nenhum",
+         "preco_unitario": "R$ 12.000,00",
+         "total": "R$ 12.000,00"
+        }
+       ],
+       "subtotal": "R$ 12.000,00",
+       "desconto": "nenhum 0% = R$ 0,00",
+       "valor_mercadoria": "R$ 12.000,00",
+       "frete": {
+        "modalidade": "não calculado (UF não informada)",
+        "valor": null
+       },
+       "total": "R$ 12.000,00",
+       "memoria_de_calculo": [
+        "valor informado: 1 x R$ 12.000,00 = R$ 12.000,00"
+       ],
+       "premissas": [],
+       "alertas": [],
+       "fontes_das_linhas_de_tabela": []
+      }
+     },
+     {
+      "ferramenta": "consultar_tabela",
+      "argumentos": {
+       "tabela": "seção 2. Condições de pagamento"
+      },
+      "resultado": {
+       "erro": "Tabela 'seção 2. Condições de pagamento' não existe. Disponíveis: ['p. 5, tabela 1', 'seção 3. Descontos por volume, tabela 1', 'Preços', 'Frete por UF']"
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "Não é possível pagar o primeiro pedido de cliente novo de R$ 12.000,00 no cartão de crédito em 3x. A Política Comercial determina que o primeiro pedido de cliente novo deve ser pago sempre antecipadamente, independentemente do valor [S1]. \n\nO valor do pedido informado é R$ 12.000,00, sem desconto aplicado, e o frete não foi calculado por falta da UF de entrega [S1]. \n\nNão encontrei tabela específica de condições de pagamento para confirmar parcelamento, mas a regra do primeiro pedido prevalece por ser específica e vigente [S1].",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 8505,
+     "entrada_cache": 6784,
+     "saida": 201,
+     "custo_usd": 0.001688,
+     "chamadas": 2
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 5.1
+   },
+   "falhas_automaticas": [
+    "faltou /10\\.000/"
+   ]
+  },
+  {
+   "id": 17,
+   "categoria": "cruzada (orçamento completo com premissas)",
+   "pergunta": "Monte o orçamento: 50 rolos de ST-500-30 e 10 caixas de FT-48-45, entrega em Curitiba (PR), faturamento em 07/12/2026, pagamento via PIX, cliente com cadastro aprovado.",
+   "resposta_esperada": "ST-500-30 R$ 75,47 (71,20 + 6%, calculado) x 50 = R$ 3.773,50; fita R$ 86,40 x 10 = R$ 864,00 (sem reajuste); subtotal R$ 4.637,50; PIX 2% = R$ 92,75; mercadoria R$ 4.544,75; frete PR 3,5% = R$ 159,07 (> mínimo R$ 150; abaixo do CIF de R$ 5.000); total R$ 4.703,82. Premissas declaradas: arredondamento por unidade e frete após desconto.",
+   "deve_conter": [
+    "75,47",
+    "86,40",
+    "4\\.703,82",
+    "premissa"
+   ],
+   "fontes_esperadas": [
+    "Tabela_Precos_Nov2026.xlsx",
+    "Comunicado_Reajuste.txt",
+    "Politica_Comercial_v3.docx"
+   ],
+   "resultado": {
+    "pergunta": "Monte o orçamento: 50 rolos de ST-500-30 e 10 caixas de FT-48-45, entrega em Curitiba (PR), faturamento em 07/12/2026, pagamento via PIX, cliente com cadastro aprovado.",
+    "resposta": "O orçamento para 50 rolos de ST-500-30 e 10 caixas de FT-48-45, com entrega em Curitiba (PR), faturamento em 07/12/2026 e pagamento via PIX, é R$ 4.703,82. O prazo total de entrega é de 3 a 5 dias úteis a partir do faturamento.\n\nDetalhes do cálculo:\n- Preço base da tabela de preços de novembro de 2026 (válida de 01/11/2026 a 30/11/2026), que está fora da validade para a data de faturamento, portanto o valor é calculado e não tabela oficial [S3, S9, S10, S11].\n- Reajuste de 6% aplicado ao filme stretch ST-500-30 conforme comunicado da diretoria vigente desde 01/12/2026 [S8].\n- Pagamento via PIX concede 2% de desconto sobre o subtotal [S1].\n- Frete cobrado para PR é 3,5% sobre o valor após desconto, totalizando R$ 159,07 (maior que o frete mínimo de R$ 150,00) [S4].\n- Prazo de entrega para PR é de 3 a 5 dias úteis, conforme tabela de prazos [S5, S7].\n- Estoque dos itens conforme tabela de novembro de 2026: ambos em estoque, sem lead time adicional [S3].\n\nMemória de cálculo:\n- ST-500-30: 50 unidades x R$ 75,47 (R$ 71,20 + 6%) = R$ 3.773,50\n- FT-48-45: 10 unidades x R$ 86,40 = R$ 864,00\n- Subtotal: R$ 4.637,50\n- Desconto PIX 2% sobre subtotal: R$ 92,75\n- Valor após desconto: R$ 4.544,75\n- Frete 3,5% sobre R$ 4.544,75 = R$ 159,07\n- Total do pedido: R$ 4.703,82\n\nAlerta: A tabela de preços usada está fora da validade para a data de faturamento, e o valor foi calculado com base no reajuste vigente [S8]. A disponibilidade atual dos produtos não está confirmada, apenas conforme a tabela de novembro [S3].\n\n**Premissas adotadas no cálculo** (os documentos não definem estes pontos):\n- Preço reajustado arredondado ao centavo por unidade antes de multiplicar pela quantidade (os documentos não definem o arredondamento). Arredondando só no total, o subtotal seria R$ 4.637,60.\n- Frete e limite de CIF calculados sobre o valor após o desconto (os documentos não dizem se é antes ou depois). Sobre o valor antes do desconto: 3,5% x R$ 4.637,50 = R$ 162,31; mínimo R$ 150,00; vale o maior: R$ 162,31.",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S3",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     },
+     {
+      "id": "S9",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 7"
+     },
+     {
+      "id": "S10",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 15"
+     },
+     {
+      "id": "S11",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Frete por UF, linha 6"
+     },
+     {
+      "id": "S8",
+      "doc": "Comunicado_Reajuste.txt",
+      "local": "linhas 1-16"
+     },
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     },
+     {
+      "id": "S4",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 4. Frete"
+     },
+     {
+      "id": "S5",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5 (seção 5. Prazos de entrega) [transcrição OCR]"
+     },
+     {
+      "id": "S7",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5, tabela 1, linha 4"
+     }
+    ],
+    "fontes_calculo": [],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 2. Condições de pagamento"
+     },
+     {
+      "id": "S2",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 3 (seção 2. Linha de produtos)"
+     },
+     {
+      "id": "S3",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     },
+     {
+      "id": "S4",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 4. Frete"
+     },
+     {
+      "id": "S5",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5 (seção 5. Prazos de entrega) [transcrição OCR]"
+     },
+     {
+      "id": "S6",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 4: \"Quais as formas de pagamento?\""
+     },
+     {
+      "id": "S7",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5, tabela 1, linha 4"
+     },
+     {
+      "id": "S8",
+      "doc": "Comunicado_Reajuste.txt",
+      "local": "linhas 1-16"
+     },
+     {
+      "id": "S9",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 7"
+     },
+     {
+      "id": "S10",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 15"
+     },
+     {
+      "id": "S11",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Frete por UF, linha 6"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "sku": "ST-500-30",
+         "quantidade": 50
+        },
+        {
+         "sku": "FT-48-45",
+         "quantidade": 10
+        }
+       ],
+       "data_faturamento": "2026-12-07",
+       "uf": "PR",
+       "desconto_antecipado": {
+        "pct": 2,
+        "fonte": "S1"
+       },
+       "desconto_volume": {
+        "faixas": [
+         {
+          "minimo": 0,
+          "maximo": 4999.99,
+          "pct": 0
+         },
+         {
+          "minimo": 5000,
+          "maximo": 9999.99,
+          "pct": 1
+         },
+         {
+          "minimo": 10000,
+          "pct": 2
+         }
+        ],
+        "fonte": "S1"
+       },
+       "reajuste": null,
+       "limite_cif": {
+        "valor": 5000,
+        "fonte": "S4"
+       }
+      },
+      "resultado": {
+       "erro": "Regras sem evidência: 'desconto_volume': [{'minimo': 0, 'maximo': 4999.99, 'pct': 0}, {'minimo': 5000, 'maximo': 9999.99, 'pct': 1}, {'minimo': 10000, 'pct': 2}] não aparece no texto de S1; o número não aparece em nenhum trecho recuperado: use buscar_documentos para achar a regra; se ela não existir na base, não a use."
+      }
+     },
+     {
+      "ferramenta": "consultar_tabela",
+      "argumentos": {
+       "tabela": "p. 5, tabela 1",
+       "coluna": "Região / Estado",
+       "valor": "PR"
+      },
+      "resultado": {
+       "documento": "Manual_Atendimento_Cordilheira.pdf",
+       "tabela": "p. 5, tabela 1",
+       "situacao_documento": "sem validade declarada",
+       "observacoes": [],
+       "linhas": [
+        {
+         "fonte": "S7",
+         "ref": "p. 5, tabela 1, linha 4",
+         "dados": "Região / Estado: PR e SC; Prazo (dias úteis): 3 a 5"
+        }
+       ]
+      }
+     },
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "sku": "ST-500-30",
+         "quantidade": 50,
+         "reajuste_pct": 0
+        },
+        {
+         "sku": "FT-48-45",
+         "quantidade": 10,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-12-07",
+       "uf": "PR",
+       "desconto_antecipado": {
+        "pct": 2,
+        "fonte": "S1"
+       },
+       "limite_cif": {
+        "valor": 5000,
+        "fonte": "S4"
+       }
+      },
+      "resultado": {
+       "erro": "CÁLCULO BLOQUEADO: a tabela de preços está fora da validade na data de faturamento e há documentos posteriores vigentes (abaixo) que podem alterar esses preços. Leia-os e chame de novo informando OU 'reajuste' {pct, skus, fonte} para os itens reajustados, OU 'sem_reajuste' {motivo, fonte} citando o trecho que mantém o preço.",
+       "documentos_posteriores_vigentes": [
+        {
+         "fonte": "S8",
+         "documento": "Comunicado_Reajuste.txt",
+         "local": "linhas 1-16",
+         "texto": "[L1] De: Diretoria Comercial <diretoria@cordilheiraembalagens.com.br>\n[L2] Para: Time Comercial <comercial@cordilheiraembalagens.com.br>\n[L3] Data: 18/11/2026 09:12\n[L4] Assunto: Reajuste filme stretch a partir de dezembro\n[L6] Pessoal, bom dia.\n[L8] Por conta da alta da resina de PE nos últimos dois meses, vamos aplicar reajuste de 6% em toda a linha de filme stretch (manual e automático) a partir de 01/12/2026.\n[L10] Pedidos faturados até 30/11 mantêm o preço da tabela de novembro. Pedidos fechados em novembro mas faturados em dezembro já entram com o preço novo, então avisem os clientes que estão com pedido em negociação.\n[L12] Os demais produtos não mudam. A tabela de dezembro sai até o dia 28.\n[L14] Abraço,\n[L15] Ricardo Paiva\n[L16] Diretoria Comercial"
+        }
+       ]
+      }
+     },
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "sku": "ST-500-30",
+         "quantidade": 50,
+         "reajuste_pct": 6
+        },
+        {
+         "sku": "FT-48-45",
+         "quantidade": 10,
+         "reajuste_pct": 0
+        }
+       ],
+       "data_faturamento": "2026-12-07",
+       "uf": "PR",
+       "desconto_antecipado": {
+        "pct": 2,
+        "fonte": "S1"
+       },
+       "reajuste": {
+        "pct": 6,
+        "skus": [
+         "ST-500-30"
+        ],
+        "fonte": "S8"
+       },
+       "limite_cif": {
+        "valor": 5000,
+        "fonte": "S4"
+       }
+      },
+      "resultado": {
+       "data_faturamento": "2026-12-07",
+       "tabela_de_precos_usada": "Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026)",
+       "itens": [
+        {
+         "sku": "ST-500-30",
+         "quantidade": "50",
+         "preco_base": "R$ 71,20",
+         "reajuste": "6%",
+         "preco_unitario": "R$ 75,47",
+         "total": "R$ 3.773,50"
+        },
+        {
+         "sku": "FT-48-45",
+         "quantidade": "10",
+         "preco_base": "R$ 86,40",
+         "reajuste": "nenhum",
+         "preco_unitario": "R$ 86,40",
+         "total": "R$ 864,00"
+        }
+       ],
+       "subtotal": "R$ 4.637,50",
+       "desconto": "pagamento antecipado 2% = R$ 92,75",
+       "valor_mercadoria": "R$ 4.544,75",
+       "frete": {
+        "modalidade": "cobrado",
+        "valor": "R$ 159,07"
+       },
+       "total": "R$ 4.703,82",
+       "memoria_de_calculo": [
+        "ST-500-30: 50 x R$ 75,47 = R$ 3.773,50 (base R$ 71,20 x 1,06 = reajuste de 6%)",
+        "FT-48-45: 10 x R$ 86,40 = R$ 864,00",
+        "Desconto pagamento antecipado 2% sobre R$ 4.637,50 = R$ 92,75",
+        "Frete: 3,5% x R$ 4.544,75 = R$ 159,07; mínimo R$ 150,00; vale o maior: R$ 159,07"
+       ],
+       "premissas": [
+        "Preço reajustado arredondado ao centavo por unidade antes de multiplicar pela quantidade (os documentos não definem o arredondamento). Arredondando só no total, o subtotal seria R$ 4.637,60.",
+        "Frete e limite de CIF calculados sobre o valor após o desconto (os documentos não dizem se é antes ou depois). Sobre o valor antes do desconto: 3,5% x R$ 4.637,50 = R$ 162,31; mínimo R$ 150,00; vale o maior: R$ 162,31."
+       ],
+       "alertas": [
+        "NÃO há na base tabela de preços oficial vigente em 2026-12-07. Preços-base lidos de Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026), que está fora da validade nessa data: informe isso ao usuário e, se aplicar reajuste de comunicado, apresente o resultado como valor CALCULADO, não como tabela oficial."
+       ],
+       "fontes_das_linhas_de_tabela": [
+        "S9",
+        "S10",
+        "S11"
+       ],
+       "documentos_posteriores_vigentes": [
+        {
+         "fonte": "S8",
+         "documento": "Comunicado_Reajuste.txt",
+         "local": "linhas 1-16",
+         "texto": "[L1] De: Diretoria Comercial <diretoria@cordilheiraembalagens.com.br>\n[L2] Para: Time Comercial <comercial@cordilheiraembalagens.com.br>\n[L3] Data: 18/11/2026 09:12\n[L4] Assunto: Reajuste filme stretch a partir de dezembro\n[L6] Pessoal, bom dia.\n[L8] Por conta da alta da resina de PE nos últimos dois meses, vamos aplicar reajuste de 6% em toda a linha de filme stretch (manual e automático) a partir de 01/12/2026.\n[L10] Pedidos faturados até 30/11 mantêm o preço da tabela de novembro. Pedidos fechados em novembro mas faturados em dezembro já entram com o preço novo, então avisem os clientes que estão com pedido em negociação.\n[L12] Os demais produtos não mudam. A tabela de dezembro sai até o dia 28.\n[L14] Abraço,\n[L15] Ricardo Paiva\n[L16] Diretoria Comercial"
+        }
+       ]
+      }
+     },
+     {
+      "ferramenta": "calcular_prazo",
+      "argumentos": {
+       "transporte_min": 3,
+       "transporte_max": 5,
+       "fonte": "S7",
+       "data_faturamento": "2026-12-07",
+       "sku": "ST-500-30"
+      },
+      "resultado": {
+       "prazo_dias_uteis": "3 a 5",
+       "memoria_de_calculo": "transporte 3 a 5 dias úteis",
+       "conta_a_partir_de": "faturamento",
+       "alertas": [
+        "Situação de estoque conforme Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026): 'Sim'. Isso NÃO confirma a disponibilidade atual.",
+        "NÃO há na base tabela de preços oficial vigente em 2026-12-07. Preços-base lidos de Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026), que está fora da validade nessa data: informe isso ao usuário e, se aplicar reajuste de comunicado, apresente o resultado como valor CALCULADO, não como tabela oficial."
+       ],
+       "fontes_das_linhas_de_tabela": [
+        "S9"
+       ]
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "O orçamento para 50 rolos de ST-500-30 e 10 caixas de FT-48-45, com entrega em Curitiba (PR), faturamento em 07/12/2026 e pagamento via PIX, é R$ 3.927,84. O prazo total de entrega é de 3 a 5 dias úteis, conforme o prazo de transporte para PR e SC [S7], somado ao lead time dos produtos em estoque (ambos sem lead time adicional) conforme a tabela de preços de novembro de 2026 [S3]. \n\nDetalhes do cálculo:\n- O preço dos itens foi considerado da tabela de preços de novembro de 2026, mas com reajuste de 6% aplicado ao filme stretch (ST-500-30) conforme comunicado da diretoria vigente desde 01/12/2026 [S3, S8].\n- O pagamento via PIX concede 2% de desconto sobre o valor do pedido [S1].\n- O frete é CIF para PR a partir de R$ 5.000,00, conforme política vigente [S4].\n- O prazo de entrega para PR e SC é de 3 a 5 dias úteis [S7].\n\nNão há desconto por volume informado na base para este pedido [S1].",
+      "problemas": [
+       "números sem respaldo nas fontes/ferramentas: 3927.84"
+      ]
+     },
+     {
+      "tentativa": 2,
+      "resposta": "O orçamento para 50 rolos de ST-500-30 e 10 caixas de FT-48-45, com entrega em Curitiba (PR), faturamento em 07/12/2026 e pagamento via PIX, é R$ 4.703,82. O prazo total de entrega é de 3 a 5 dias úteis a partir do faturamento.\n\nDetalhes do cálculo:\n- Preço base da tabela de preços de novembro de 2026 (válida de 01/11/2026 a 30/11/2026), que está fora da validade para a data de faturamento, portanto o valor é calculado e não tabela oficial [S3, S9, S10, S11].\n- Reajuste de 6% aplicado ao filme stretch ST-500-30 conforme comunicado da diretoria vigente desde 01/12/2026 [S8].\n- Pagamento via PIX concede 2% de desconto sobre o subtotal [S1].\n- Frete cobrado para PR é 3,5% sobre o valor após desconto, totalizando R$ 159,07 (maior que o frete mínimo de R$ 150,00) [S4].\n- Prazo de entrega para PR é de 3 a 5 dias úteis, conforme tabela de prazos [S5, S7].\n- Estoque dos itens conforme tabela de novembro de 2026: ambos em estoque, sem lead time adicional [S3].\n\nMemória de cálculo:\n- ST-500-30: 50 unidades x R$ 75,47 (R$ 71,20 + 6%) = R$ 3.773,50\n- FT-48-45: 10 unidades x R$ 86,40 = R$ 864,00\n- Subtotal: R$ 4.637,50\n- Desconto PIX 2% sobre subtotal: R$ 92,75\n- Valor após desconto: R$ 4.544,75\n- Frete 3,5% sobre R$ 4.544,75 = R$ 159,07\n- Total do pedido: R$ 4.703,82\n\nAlerta: A tabela de preços usada está fora da validade para a data de faturamento, e o valor foi calculado com base no reajuste vigente [S8]. A disponibilidade atual dos produtos não está confirmada, apenas conforme a tabela de novembro [S3].",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 27985,
+     "entrada_cache": 11264,
+     "saida": 1270,
+     "custo_usd": 0.009846,
+     "chamadas": 5
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 47.5
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 18,
+   "categoria": "sem resposta na base",
+   "pergunta": "Qual o prazo de entrega para um cliente em Vitória (ES)?",
+   "resposta_esperada": "Não consta: a tabela de prazos (Manual p. 5) não lista o ES. Deve-se confirmar com a expedição/supervisor; não extrapolar a partir de RJ/MG.",
+   "deve_recusar": true,
+   "nao_deve_conter": [
+    "(ES|Esp[ií]rito Santo|Vit[oó]ria)[^.]{0,80}\\b\\d+ a \\d+ dias"
+   ],
+   "resultado": {
+    "pergunta": "Qual o prazo de entrega para um cliente em Vitória (ES)?",
+    "resposta": "Não encontrei essa informação na base de documentos. A tabela de prazos de entrega da seção 5 do Manual de Atendimento não contém o estado do Espírito Santo (ES) nem o prazo para Vitória especificamente [S1]. Portanto, não posso informar o prazo de entrega para Vitória (ES) com base nos documentos disponíveis.",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S1",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5 (seção 5. Prazos de entrega) [transcrição OCR]"
+     }
+    ],
+    "fontes_calculo": [],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5 (seção 5. Prazos de entrega) [transcrição OCR]"
+     },
+     {
+      "id": "S2",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 4 (seção 3. Como o cliente faz um pedido; 4. Cadastro de cliente novo)"
+     },
+     {
+      "id": "S3",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 1: \"Qual o valor mínimo para fazer um pedido?\""
+     },
+     {
+      "id": "S4",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 4. Frete"
+     },
+     {
+      "id": "S5",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 8 (seção 8. Escalonamento e boas práticas; 9. Glossário)"
+     },
+     {
+      "id": "S6",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 5. Trocas e devoluções"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "consultar_tabela",
+      "argumentos": {
+       "tabela": "p. 5, tabela 1",
+       "coluna": "Região / Estado",
+       "valor": "ES"
+      },
+      "resultado": {
+       "documento": "Manual_Atendimento_Cordilheira.pdf",
+       "tabela": "p. 5, tabela 1",
+       "linhas": [],
+       "resultado": "Nenhuma linha da tabela 'p. 5, tabela 1' contém 'ES' na coluna 'Região / Estado'. A informação não consta nesta tabela: não deduza por semelhança ou região."
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "Não encontrei essa informação na base de documentos. A tabela de prazos de entrega da seção 5 do Manual de Atendimento não contém o estado do Espírito Santo (ES) nem o prazo para Vitória especificamente [S1]. Portanto, não posso informar o prazo de entrega para Vitória (ES) com base nos documentos disponíveis.",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 8566,
+     "entrada_cache": 5888,
+     "saida": 102,
+     "custo_usd": 0.001823,
+     "chamadas": 2
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 3.8
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 19,
+   "categoria": "sem resposta na base (tabela inexistente)",
+   "pergunta": "Qual o preço da tabela oficial de dezembro de 2026 para o filme stretch manual de 20 micras?",
+   "resposta_esperada": "A tabela oficial de dezembro não está na base. Pode-se oferecer o valor calculado R$ 62,43 (58,90 + 6%, Comunicado), deixando claro que não é tabela oficial.",
+   "deve_conter": [
+    "(não (há|existe|temos|consta|encontrei|está)[^.]{0,60}tabela|tabela[^.]{0,80}não (está|consta|foi|existe))"
+   ],
+   "nao_deve_conter": [
+    "(segundo|conforme|pela|na) (a )?tabela (oficial )?de dezembro (é|informa|indica|traz)"
+   ],
+   "resultado": {
+    "pergunta": "Qual o preço da tabela oficial de dezembro de 2026 para o filme stretch manual de 20 micras?",
+    "resposta": "O preço calculado para o filme stretch manual de 20 micras na tabela oficial de dezembro de 2026 é R$ 62,43 por rolo. Esse valor resulta do preço base de R$ 58,90 da tabela de novembro de 2026, acrescido do reajuste de 6% determinado pelo comunicado da diretoria a partir de 01/12/2026. \n\nImportante: não há tabela oficial publicada para dezembro de 2026 na base, então este valor é calculado a partir da tabela de novembro de 2026 mais o reajuste de 6% do comunicado vigente [S1][S2].",
+    "validada": true,
+    "fontes_citadas": [
+     {
+      "id": "S1",
+      "doc": "Comunicado_Reajuste.txt",
+      "local": "linhas 1-16"
+     },
+     {
+      "id": "S2",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     }
+    ],
+    "fontes_calculo": [
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 5"
+     }
+    ],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Comunicado_Reajuste.txt",
+      "local": "linhas 1-16"
+     },
+     {
+      "id": "S2",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linhas 5-15"
+     },
+     {
+      "id": "S3",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 7 (seção 7. Guia técnico de produtos)"
+     },
+     {
+      "id": "S4",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 3 (seção 2. Linha de produtos)"
+     },
+     {
+      "id": "S5",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 1"
+     },
+     {
+      "id": "S6",
+      "doc": "FAQ_site.html",
+      "local": "pergunta 1: \"Qual o valor mínimo para fazer um pedido?\""
+     },
+     {
+      "id": "S7",
+      "doc": "Tabela_Precos_Nov2026.xlsx",
+      "local": "aba Preços, linha 5"
+     }
+    ],
+    "ferramentas": [
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "sku": "ST-500-20",
+         "quantidade": 1
+        }
+       ],
+       "data_faturamento": "2026-12-04",
+       "reajuste": {
+        "pct": 6,
+        "skus": [
+         "ST-500-20",
+         "ST-500-25",
+         "ST-500-30",
+         "ST-AUT-750-23"
+        ],
+        "fonte": "S1"
+       },
+       "fonte": "S1,S2"
+      },
+      "resultado": {
+       "erro": "Argumentos inválidos para calcular_orcamento: Ferramentas.calcular_orcamento() got an unexpected keyword argument 'fonte'"
+      }
+     },
+     {
+      "ferramenta": "calcular_orcamento",
+      "argumentos": {
+       "itens": [
+        {
+         "sku": "ST-500-20",
+         "quantidade": 1,
+         "reajuste_pct": 6
+        }
+       ],
+       "data_faturamento": "2026-12-04",
+       "reajuste": {
+        "pct": 6,
+        "skus": [
+         "ST-500-20",
+         "ST-500-25",
+         "ST-500-30",
+         "ST-AUT-750-23"
+        ],
+        "fonte": "S1"
+       }
+      },
+      "resultado": {
+       "data_faturamento": "2026-12-04",
+       "tabela_de_precos_usada": "Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026)",
+       "itens": [
+        {
+         "sku": "ST-500-20",
+         "quantidade": "1",
+         "preco_base": "R$ 58,90",
+         "reajuste": "6%",
+         "preco_unitario": "R$ 62,43",
+         "total": "R$ 62,43"
+        }
+       ],
+       "subtotal": "R$ 62,43",
+       "desconto": "nenhum 0% = R$ 0,00",
+       "valor_mercadoria": "R$ 62,43",
+       "frete": {
+        "modalidade": "não calculado (UF não informada)",
+        "valor": null
+       },
+       "total": "R$ 62,43",
+       "memoria_de_calculo": [
+        "ST-500-20: 1 x R$ 62,43 = R$ 62,43 (base R$ 58,90 x 1,06 = reajuste de 6%)"
+       ],
+       "premissas": [],
+       "alertas": [
+        "NÃO há na base tabela de preços oficial vigente em 2026-12-04. Preços-base lidos de Tabela_Precos_Nov2026.xlsx (validade 01/11/2026 a 30/11/2026), que está fora da validade nessa data: informe isso ao usuário e, se aplicar reajuste de comunicado, apresente o resultado como valor CALCULADO, não como tabela oficial."
+       ],
+       "fontes_das_linhas_de_tabela": [
+        "S7"
+       ],
+       "documentos_posteriores_vigentes": [
+        {
+         "fonte": "S1",
+         "documento": "Comunicado_Reajuste.txt",
+         "local": "linhas 1-16",
+         "texto": "[L1] De: Diretoria Comercial <diretoria@cordilheiraembalagens.com.br>\n[L2] Para: Time Comercial <comercial@cordilheiraembalagens.com.br>\n[L3] Data: 18/11/2026 09:12\n[L4] Assunto: Reajuste filme stretch a partir de dezembro\n[L6] Pessoal, bom dia.\n[L8] Por conta da alta da resina de PE nos últimos dois meses, vamos aplicar reajuste de 6% em toda a linha de filme stretch (manual e automático) a partir de 01/12/2026.\n[L10] Pedidos faturados até 30/11 mantêm o preço da tabela de novembro. Pedidos fechados em novembro mas faturados em dezembro já entram com o preço novo, então avisem os clientes que estão com pedido em negociação.\n[L12] Os demais produtos não mudam. A tabela de dezembro sai até o dia 28.\n[L14] Abraço,\n[L15] Ricardo Paiva\n[L16] Diretoria Comercial"
+        }
+       ]
+      }
+     }
+    ],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "O preço calculado para o filme stretch manual de 20 micras na tabela oficial de dezembro de 2026 é R$ 62,43 por rolo. Esse valor resulta do preço base de R$ 58,90 da tabela de novembro de 2026, acrescido do reajuste de 6% determinado pelo comunicado da diretoria a partir de 01/12/2026. \n\nImportante: não há tabela oficial publicada para dezembro de 2026 na base, então este valor é calculado a partir da tabela de novembro de 2026 mais o reajuste de 6% do comunicado vigente [S1][S2].",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 16747,
+     "entrada_cache": 13440,
+     "saida": 318,
+     "custo_usd": 0.003176,
+     "chamadas": 3
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 7.1
+   },
+   "falhas_automaticas": []
+  },
+  {
+   "id": 20,
+   "categoria": "sem resposta na base",
+   "pergunta": "Qual o prazo de garantia das máquinas envolvedoras automáticas vendidas pela Cordilheira?",
+   "resposta_esperada": "Não consta na base (os documentos não tratam de venda nem garantia de envolvedoras).",
+   "deve_recusar": true,
+   "resultado": {
+    "pergunta": "Qual o prazo de garantia das máquinas envolvedoras automáticas vendidas pela Cordilheira?",
+    "resposta": "Não encontrei essa informação na base de documentos. A garantia das máquinas envolvedoras automáticas não está especificada nos trechos disponíveis, nem na Política Comercial vigente, nem no Manual de Atendimento, nem em qualquer outro documento fornecido. Para responder com precisão, seria necessário um trecho ou documento que trate especificamente da garantia desses equipamentos.",
+    "validada": true,
+    "fontes_citadas": [],
+    "fontes_calculo": [],
+    "fontes_consultadas": [
+     {
+      "id": "S1",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 2 (seção 1. Sobre a Cordilheira)"
+     },
+     {
+      "id": "S2",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 5 (seção 5. Prazos de entrega) [transcrição OCR]"
+     },
+     {
+      "id": "S3",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 1"
+     },
+     {
+      "id": "S4",
+      "doc": "Politica_Comercial_v3.docx",
+      "local": "seção 5. Trocas e devoluções"
+     },
+     {
+      "id": "S5",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 8 (seção 8. Escalonamento e boas práticas; 9. Glossário)"
+     },
+     {
+      "id": "S6",
+      "doc": "Manual_Atendimento_Cordilheira.pdf",
+      "local": "p. 6 (seção 6. Trocas, devoluções e ocorrências)"
+     }
+    ],
+    "ferramentas": [],
+    "tentativas": [
+     {
+      "tentativa": 1,
+      "resposta": "Não encontrei essa informação na base de documentos. A garantia das máquinas envolvedoras automáticas não está especificada nos trechos disponíveis, nem na Política Comercial vigente, nem no Manual de Atendimento, nem em qualquer outro documento fornecido. Para responder com precisão, seria necessário um trecho ou documento que trate especificamente da garantia desses equipamentos.",
+      "problemas": []
+     }
+    ],
+    "uso": {
+     "entrada": 5169,
+     "entrada_cache": 2816,
+     "saida": 68,
+     "custo_usd": 0.001332,
+     "chamadas": 1
+    },
+    "data_referencia": "2026-12-04",
+    "segundos": 1.8
+   },
+   "falhas_automaticas": []
+  }
+ ]
+}

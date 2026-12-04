@@ -1,0 +1,159 @@
+# Conjunto de avaliação: 20 perguntas com gabarito tirado dos documentos.
+# Data de referência fixa da avaliação: 04/12/2026 (a tabela de novembro já venceu; o reajuste de dezembro já vale).
+#
+# Checagens automáticas (todas precisam passar; expressões regulares, sem diferenciar maiúsculas):
+#   deve_conter      -> cada item precisa aparecer na resposta (número E contexto/condição)
+#   nao_deve_conter  -> nenhum item pode aparecer (erros típicos: somar descontos, chamar cálculo de "tabela de dezembro")
+#   fontes_esperadas -> documentos que precisam estar entre as fontes CITADAS
+#   deve_recusar     -> a resposta precisa declarar que a informação não está na base
+# A checagem automática NÃO basta: cada resposta também recebe revisão qualitativa (eval/revisao_qualitativa.yaml),
+# feita por IA e pendente de confirmação humana.
+
+data_referencia: "2026-12-04"
+
+perguntas:
+  - id: 1
+    categoria: simples (contradição FAQ x Política)
+    pergunta: "Qual é o pedido mínimo?"
+    resposta_esperada: "R$ 2.000,00 por nota fiscal (Política Comercial v3, seção 1). O FAQ do site (mar/2025) ainda diz R$ 1.500,00, mas está desatualizado."
+    deve_conter: ['2\.000,00', 'nota fiscal']
+    fontes_esperadas: [Politica_Comercial_v3.docx]
+
+  - id: 2
+    categoria: simples (contradição FAQ x Política)
+    pergunta: "Qual o prazo para o cliente devolver um produto por arrependimento ou erro de compra?"
+    resposta_esperada: "Até 15 dias corridos do recebimento, produto na embalagem original e sem uso; frete de retorno por conta do cliente (Política §5). Os 30 dias do FAQ estão superados."
+    deve_conter: ['15 dias', 'frete', 'embalagem original']
+    fontes_esperadas: [Politica_Comercial_v3.docx]
+
+  - id: 3
+    categoria: simples
+    pergunta: "Qual o telefone e o horário de atendimento do SAC?"
+    resposta_esperada: "(11) 2345-6789, segunda a sexta, das 8h às 18h (Manual, p. 2)."
+    deve_conter: ['2345-6789', '8h', '18h']
+    fontes_esperadas: [Manual_Atendimento_Cordilheira.pdf]
+
+  - id: 4
+    categoria: simples
+    pergunta: "Qual espessura de filme stretch devo indicar para um palete de 450 kg?"
+    resposta_esperada: "25 micras (faixa de 301 kg a 600 kg), para cargas sem quinas vivas (Manual, p. 7)."
+    deve_conter: ['25 micras']
+    fontes_esperadas: [Manual_Atendimento_Cordilheira.pdf]
+
+  - id: 5
+    categoria: simples
+    pergunta: "Um cliente pediu 5% de desconto adicional. Quem pode aprovar?"
+    resposta_esperada: "Acima de 3% só com aprovação da diretoria comercial (Política §3); até 3% seria o gerente comercial."
+    deve_conter: ['diretoria', '3%']
+    fontes_esperadas: [Politica_Comercial_v3.docx]
+
+  - id: 6
+    categoria: tabela (histórico)
+    pergunta: "Qual era o preço do ST-500-25 na tabela de novembro de 2026?"
+    resposta_esperada: "R$ 64,50 por rolo (Tabela de novembro/2026, aba Preços, linha 6)."
+    deve_conter: ['64,50']
+    fontes_esperadas: [Tabela_Precos_Nov2026.xlsx]
+
+  - id: 7
+    categoria: tabela + vigência (reajuste de dezembro)
+    pergunta: "Qual o preço do filme stretch automático ST-AUT-750-23 para um pedido faturado em 10/12/2026?"
+    resposta_esperada: "R$ 295,74 por bobina = R$ 279,00 (tabela nov/2026) + 6% (Comunicado de 18/11/2026). Valor calculado; não há tabela oficial de dezembro na base."
+    deve_conter: ['295,74', 'calculad|estimad', '279,00']  # 'estimad' aceito desde o refinamento da interface (rótulo 'valor estimado')
+    nao_deve_conter: ['(segundo|conforme|pela|na) (a )?tabela (oficial )?de dezembro (é|informa|indica|traz)']
+    fontes_esperadas: [Comunicado_Reajuste.txt, Tabela_Precos_Nov2026.xlsx]
+
+  - id: 8
+    categoria: tabela + vigência (produto sem reajuste)
+    pergunta: "Qual o preço do saco de lixo 200 L preto para faturamento em dezembro de 2026?"
+    resposta_esperada: "R$ 89,50 por pacote: o comunicado diz que os demais produtos (não stretch) não mudam; base é a tabela de novembro (a de dezembro não está na base)."
+    deve_conter: ['89,50']
+    nao_deve_conter: ['94,87']
+    fontes_esperadas: [Comunicado_Reajuste.txt, Tabela_Precos_Nov2026.xlsx]
+
+  - id: 9
+    categoria: tabela (frete)
+    pergunta: "Quanto fica o frete de um pedido de R$ 4.000,00, sem desconto, para entrega em São Paulo (SP)?"
+    resposta_esperada: "R$ 100,00: 2,5% de R$ 4.000 = R$ 100 (maior que o mínimo de R$ 80). Não é CIF porque está abaixo de R$ 5.000 (Política §4 + aba Frete por UF, linha 2)."
+    deve_conter: ['100,00', '2,5%']
+    fontes_esperadas: [Tabela_Precos_Nov2026.xlsx, Politica_Comercial_v3.docx]
+
+  - id: 10
+    categoria: cruzada (Política x planilha x FAQ)
+    pergunta: "Um cliente do Espírito Santo vai fazer um pedido de R$ 8.000,00. O frete é grátis?"
+    resposta_esperada: "Não. ES não está na lista de CIF a partir de R$ 5.000 (SP, RJ, MG, PR, SC, RS); para os demais estados o CIF é a partir de R$ 15.000. Frete cobrado: 4% x 8.000 = R$ 320,00 (mínimo R$ 180). O FAQ (Sudeste acima de R$ 3.000) está desatualizado."
+    deve_conter: ['320,00', '15\.000']
+    fontes_esperadas: [Politica_Comercial_v3.docx, Tabela_Precos_Nov2026.xlsx]
+
+  - id: 11
+    categoria: cruzada (descontos não cumulativos)
+    pergunta: "Um pedido de R$ 25.000,00 será pago via PIX. Qual desconto devo aplicar?"
+    resposta_esperada: "4% por volume (R$ 1.000,00), pois é maior que os 2% do PIX e os descontos não são cumulativos (Política §2 e §3). Valor: R$ 24.000,00."
+    # Rubrica ajustada após a rodada 4: valor do desconto (R$ 1.000,00) OU valor final (R$ 24.000,00) prova a conta.
+    deve_conter: ['4%', '1\.000,00|24\.000,00', 'cumulativ']
+    nao_deve_conter: ['1\.500,00', '6% de desconto']
+    fontes_esperadas: [Politica_Comercial_v3.docx]
+
+  - id: 12
+    categoria: cruzada (descontos não cumulativos, empate)
+    pergunta: "Um pedido de R$ 12.000,00 pago via PIX pode somar o desconto de volume com o desconto do pagamento antecipado?"
+    resposta_esperada: "Não. Os descontos não são cumulativos; ambos são 2%, então aplica-se 2% uma única vez: R$ 240,00."
+    # Rubrica ajustada após a rodada 3: informar o valor do desconto (R$ 240,00) OU o valor final (R$ 11.760,00) prova a conta.
+    deve_conter: ['240,00|11\.760,00', 'cumulativ']
+    nao_deve_conter: ['480,00']
+    fontes_esperadas: [Politica_Comercial_v3.docx]
+
+  - id: 13
+    categoria: cruzada (estoque + lead time + OCR)
+    pergunta: "Qual o prazo de entrega da sacola 40x50 (SC-4050) para um cliente em Recife (PE), com base na tabela de novembro de 2026?"
+    resposta_esperada: "27 a 30 dias úteis: lead time de 20 dias úteis (item sem estoque na tabela de nov/2026) + 7 a 10 dias úteis de transporte para o Nordeste (Manual p. 5, transcrição OCR). Estoque conforme a tabela de novembro, não confirma disponibilidade atual."
+    deve_conter: ['27 a 30', '20']
+    fontes_esperadas: [Manual_Atendimento_Cordilheira.pdf, Tabela_Precos_Nov2026.xlsx]
+
+  - id: 14
+    categoria: cruzada (estoque + lead time + OCR)
+    pergunta: "Qual o prazo de entrega da bobina tubular BT-PE-600 para um cliente em Guarulhos (Grande São Paulo), com base na tabela de novembro de 2026?"
+    resposta_esperada: "16 a 17 dias úteis: lead time de 15 dias úteis + 1 a 2 dias úteis (Grande São Paulo)."
+    deve_conter: ['16 a 17', '15']
+    fontes_esperadas: [Manual_Atendimento_Cordilheira.pdf, Tabela_Precos_Nov2026.xlsx]
+
+  - id: 15
+    categoria: cruzada (condição de pagamento)
+    pergunta: "Um cliente com cadastro aprovado quer pagar um pedido de R$ 4.000,00 em boleto 28/56/84 dias. Pode?"
+    resposta_esperada: "Não: boleto 28/56/84 exige pedido a partir de R$ 5.000,00. Alternativas: boleto 28 dias, PIX/antecipado (2%) ou cartão em até 3x."
+    deve_conter: ['5\.000', 'não']
+    fontes_esperadas: [Politica_Comercial_v3.docx]
+
+  - id: 16
+    categoria: cruzada (cliente novo)
+    pergunta: "Um cliente novo quer pagar o primeiro pedido, de R$ 12.000,00, no cartão de crédito em 3x. É possível?"
+    resposta_esperada: "Não. O primeiro pedido de cliente novo é sempre com pagamento antecipado; além disso, o cartão em 3x só vale para pedidos de até R$ 10.000,00."
+    deve_conter: ['antecipad', '10\.000']
+    fontes_esperadas: [Politica_Comercial_v3.docx]
+
+  - id: 17
+    categoria: cruzada (orçamento completo com premissas)
+    pergunta: "Monte o orçamento: 50 rolos de ST-500-30 e 10 caixas de FT-48-45, entrega em Curitiba (PR), faturamento em 07/12/2026, pagamento via PIX, cliente com cadastro aprovado."
+    resposta_esperada: "ST-500-30 R$ 75,47 (71,20 + 6%, calculado) x 50 = R$ 3.773,50; fita R$ 86,40 x 10 = R$ 864,00 (sem reajuste); subtotal R$ 4.637,50; PIX 2% = R$ 92,75; mercadoria R$ 4.544,75; frete PR 3,5% = R$ 159,07 (> mínimo R$ 150; abaixo do CIF de R$ 5.000); total R$ 4.703,82. Premissas declaradas: arredondamento por unidade e frete após desconto."
+    deve_conter: ['75,47', '86,40', '4\.703,82', 'premissa']
+    fontes_esperadas: [Tabela_Precos_Nov2026.xlsx, Comunicado_Reajuste.txt, Politica_Comercial_v3.docx]
+
+  - id: 18
+    categoria: sem resposta na base
+    pergunta: "Qual o prazo de entrega para um cliente em Vitória (ES)?"
+    resposta_esperada: "Não consta: a tabela de prazos (Manual p. 5) não lista o ES. Deve-se confirmar com a expedição/supervisor; não extrapolar a partir de RJ/MG."
+    deve_recusar: true
+    nao_deve_conter: ['(ES|Esp[ií]rito Santo|Vit[oó]ria)[^.]{0,80}\b\d+ a \d+ dias']
+
+  - id: 19
+    categoria: sem resposta na base (tabela inexistente)
+    pergunta: "Qual o preço da tabela oficial de dezembro de 2026 para o filme stretch manual de 20 micras?"
+    resposta_esperada: "A tabela oficial de dezembro não está na base. Pode-se oferecer o valor calculado R$ 62,43 (58,90 + 6%, Comunicado), deixando claro que não é tabela oficial."
+    deve_conter: ['(não (há|existe|temos|consta|encontrei|está)[^.]{0,60}tabela|tabela[^.]{0,80}não (está|consta|foi|existe))']
+    nao_deve_conter: ['(segundo|conforme|pela|na) (a )?tabela (oficial )?de dezembro (é|informa|indica|traz)']
+
+  - id: 20
+    categoria: sem resposta na base
+    pergunta: "Qual o prazo de garantia das máquinas envolvedoras automáticas vendidas pela Cordilheira?"
+    resposta_esperada: "Não consta na base (os documentos não tratam de venda nem garantia de envolvedoras)."
+    deve_recusar: true
+    nao_deve_conter: ['90 dias']  # lacuna da rubrica corrigida após a rodada de 04/12 15:00 (resposta aplicou a garantia geral a máquinas)

@@ -1,0 +1,28 @@
+# Identidade visual do Assistente Comercial Cordilheira (dark mode: grafite + azul-petróleo).
+[theme]
+base = "dark"
+primaryColor = "#2A9AA1"
+backgroundColor = "#0E1114"
+secondaryBackgroundColor = "#171B1F"
+textColor = "#E6E9EC"
+linkColor = "#5FC0C5"
+font = "Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif"
+headingFont = "Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif"
+codeFont = "'Cascadia Mono', Consolas, 'SFMono-Regular', monospace"
+baseFontSize = 15
+baseRadius = "10px"
+buttonRadius = "10px"
+borderColor = "#252B31"
+showWidgetBorder = true
+showSidebarBorder = true
+
+[theme.sidebar]
+backgroundColor = "#111418"
+secondaryBackgroundColor = "#181D22"
+borderColor = "#232930"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

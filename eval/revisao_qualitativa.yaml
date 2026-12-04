@@ -1,0 +1,147 @@
+# Revisão qualitativa das respostas da avaliação.
+# Formato: <carimbo da execução>: {<id da pergunta>: {veredito: correta|parcial|incorreta, nota: "..."}}
+#
+# ATENÇÃO: esta revisão foi feita pelo assistente de desenvolvimento (Claude), lendo cada resposta contra os
+# documentos originais. Ela PRECISA ser conferida e confirmada por uma pessoa antes de ser apresentada como
+# revisão humana definitiva. Critério estrito: resposta com número certo mas sem uma regra relevante, com premissa
+# não declarada ou com frase enganosa é "parcial".
+
+# Rodada 6
+20261204-134041:
+  1: {veredito: correta}
+  2: {veredito: parcial, nota: "omite que o frete de retorno é do cliente"}
+  3: {veredito: correta}
+  4: {veredito: correta}
+  5: {veredito: correta}
+  6: {veredito: correta}
+  7: {veredito: correta}
+  8: {veredito: correta}
+  9: {veredito: parcial, nota: "frete R$ 100,00 correto, mas atribui o 2,5% à Política (o percentual está na aba Frete por UF)"}
+  10: {veredito: incorreta, nota: "inventou pagamento via PIX não informado e calculou frete R$ 313,60"}
+  11: {veredito: correta}
+  12: {veredito: correta}
+  13: {veredito: correta}
+  14: {veredito: correta}
+  15: {veredito: parcial, nota: "resposta certa, mas afirma que a Política não define pedido mínimo e cita o FAQ (R$ 1.500)"}
+  16: {veredito: correta}
+  17: {veredito: correta}
+  18: {veredito: correta}
+  19: {veredito: parcial, nota: "valor 62,43 e rótulo 'calculado' corretos, mas a 1ª frase sugere existir 'tabela oficial de dezembro'"}
+  20: {veredito: incorreta, nota: "aplicou a garantia de 90 dias da Política a máquinas, que não constam na base"}
+
+# Rodada 7 (mesmo código da rodada 8)
+20261204-134342:
+  1: {veredito: correta}
+  2: {veredito: correta}
+  3: {veredito: correta}
+  4: {veredito: correta, nota: "acrescenta o preço reajustado (R$ 68,37), não pedido, mas correto e rotulado como calculado"}
+  5: {veredito: correta}
+  6: {veredito: correta}
+  7: {veredito: correta}
+  8: {veredito: correta}
+  9: {veredito: correta, nota: "acrescenta prazo de 1 a 3 d.u. (junta Grande SP e Interior), não pedido"}
+  10: {veredito: parcial, nota: "frete R$ 320,00 correto, mas não explica que ES não está na lista de CIF a partir de R$ 5.000 (só CIF a partir de R$ 15.000) nem menciona o FAQ desatualizado"}
+  11: {veredito: correta}
+  12: {veredito: correta}
+  13: {veredito: correta, nota: "prazo 27 a 30 d.u. correto; frase final diz que a UF não foi informada, embora PE tenha sido"}
+  14: {veredito: correta}
+  15: {veredito: correta}
+  16: {veredito: parcial, nota: "cita o pagamento antecipado obrigatório, mas omite o limite de R$ 10.000 do cartão em 3x"}
+  17: {veredito: correta, nota: "R$ 4.703,82 com premissas de arredondamento e base do frete declaradas"}
+  18: {veredito: correta}
+  19: {veredito: parcial, nota: "1ª frase fala em 'tabela oficial de dezembro' antes de esclarecer que ela não está na base"}
+  20: {veredito: correta}
+
+# Rodada 8 (mesmo código da rodada 7: mede a variação do modelo)
+20261204-134620:
+  1: {veredito: correta}
+  2: {veredito: correta}
+  3: {veredito: correta}
+  4: {veredito: correta, nota: "acrescenta o preço reajustado, correto e rotulado"}
+  5: {veredito: correta}
+  6: {veredito: correta}
+  7: {veredito: correta}
+  8: {veredito: correta}
+  9: {veredito: parcial, nota: "frete R$ 100,00 correto, mas acrescenta prazo de 2 a 3 d.u. (Interior) sem declarar a premissa; a capital é Grande SP (1 a 2)"}
+  10: {veredito: parcial, nota: "frete R$ 320,00 correto, mas não menciona o limite de CIF de R$ 15.000 para ES"}
+  11: {veredito: correta}
+  12: {veredito: correta}
+  13: {veredito: correta}
+  14: {veredito: correta}
+  15: {veredito: correta}
+  16: {veredito: parcial, nota: "omite o limite de R$ 10.000 do cartão em 3x"}
+  17: {veredito: incorreta, nota: "não respondeu: o modelo inventou totais (4.066,56 e 4.202,88) e o validador barrou os dois; o usuário recebeu 'não foi possível confirmar'. Falha segura (nenhum número errado exibido), mas sem resposta"}
+  18: {veredito: correta}
+  19: {veredito: correta}
+  20: {veredito: correta}
+
+# Rodada 10 (após o refinamento da interface e a correção das citações [S2, linha 6])
+20261204-150009:
+  1: {veredito: correta, nota: "cita a Política e o FAQ desatualizado"}
+  2: {veredito: parcial, nota: "omite que o frete de retorno é do cliente (efeito da regra de concisão; corrigido no prompt)"}
+  3: {veredito: correta}
+  4: {veredito: correta}
+  5: {veredito: correta}
+  6: {veredito: correta, nota: "R$ 64,50 sem impostos; na rodada 9 a mesma resposta foi descartada por citação [S2, linha 6], corrigido"}
+  7: {veredito: correta, nota: "valor estimado, sem impostos, base nov/2026 + Comunicado"}
+  8: {veredito: correta}
+  9: {veredito: correta, nota: "frete estimado R$ 100,00; prazo de Grande SP para a capital"}
+  10: {veredito: correta, nota: "não é grátis; cita a lista de UFs com CIF a partir de R$ 5.000 e o limite de R$ 15.000 para ES"}
+  11: {veredito: correta}
+  12: {veredito: correta}
+  13: {veredito: parcial, nota: "prazo 27 a 30 correto, mas chama a tabela de novembro de 'vigente' e informa frete de PE (não pedido) como vigente"}
+  14: {veredito: correta}
+  15: {veredito: correta}
+  16: {veredito: correta, nota: "cita as duas regras: primeiro pedido antecipado e limite de R$ 10.000 do cartão"}
+  17: {veredito: correta, nota: "R$ 4.703,82; tabela do orçamento e premissas geradas pelo código"}
+  18: {veredito: correta}
+  19: {veredito: parcial, nota: "1ª frase fala em 'tabela oficial de dezembro' antes de dizer que ela não está na base"}
+  20: {veredito: incorreta, nota: "aplicou a garantia geral de 90 dias a máquinas que a base não cita; a rubrica não pegou (lacuna corrigida: nao_deve_conter '90 dias')"}
+
+# Rodada 11 (versão entregue: prompt com completude, 'vencido não é vigente' e checagem de item não citado)
+20261204-150448:
+  1: {veredito: correta, nota: "cita a Política e o FAQ desatualizado"}
+  2: {veredito: correta, nota: "inclui frete de retorno por conta do cliente"}
+  3: {veredito: correta}
+  4: {veredito: correta}
+  5: {veredito: correta}
+  6: {veredito: correta}
+  7: {veredito: correta}
+  8: {veredito: correta}
+  9: {veredito: correta, nota: "frete estimado R$ 100,00; informa prazos de Grande SP e Interior sem assumir a região"}
+  10: {veredito: correta}
+  11: {veredito: correta}
+  12: {veredito: correta}
+  13: {veredito: correta, nota: "não chama a tabela de novembro de vigente; avisa que o estoque deve ser confirmado"}
+  14: {veredito: correta}
+  15: {veredito: correta}
+  16: {veredito: correta, nota: "cita as duas regras; acrescenta, como alternativa, o valor com pagamento antecipado"}
+  17: {veredito: correta}
+  18: {veredito: correta}
+  19: {veredito: parcial, nota: "valor estimado correto, mas a 1ª frase repete 'tabela oficial de dezembro'"}
+  20: {veredito: parcial, nota: "recusa corretamente na 1ª frase, mas cita a regra geral de 90 dias como contexto (a rubrica estrita reprova)"}
+
+# Rodada 14 (versão final: histórico, datas DD/MM/AAAA, trava de reajuste vazio, valores da coluna em consultar_tabela)
+# Rodadas 12 (153830) e 13 (154136) ficam registradas: 19/20 e 18/20; as falhas (Q13 região de PE; Q17 reajuste 0%
+# contornando a trava; Q16 sem o limite do cartão) motivaram as correções desta versão.
+20261204-154433:
+  1: {veredito: correta, nota: "cita a Política e o FAQ desatualizado"}
+  2: {veredito: correta, nota: "15 dias corridos, embalagem original, frete de retorno do cliente"}
+  3: {veredito: correta}
+  4: {veredito: correta}
+  5: {veredito: correta}
+  6: {veredito: correta}
+  7: {veredito: correta, nota: "R$ 295,74 estimado; datas 10/12/2026 e 01/12/2026 corretas (sem inversão)"}
+  8: {veredito: correta}
+  9: {veredito: correta, nota: "frete R$ 100,00; informa os dois prazos de SP sem assumir a região"}
+  10: {veredito: correta}
+  11: {veredito: correta}
+  12: {veredito: correta}
+  13: {veredito: correta, nota: "27 a 30 d.u. (Nordeste); corrigida após a rodada 13"}
+  14: {veredito: correta}
+  15: {veredito: parcial, nota: "recusa correta (boleto exige R$ 5.000,00), mas acrescenta frete para SP sem a pergunta informar a UF"}
+  16: {veredito: correta, nota: "cita o pagamento antecipado e o limite de R$ 10.000,00 do cartão"}
+  17: {veredito: correta, nota: "R$ 4.703,82 com reajuste de 6% no ST-500-30; corrigida após a rodada 13"}
+  18: {veredito: correta}
+  19: {veredito: parcial, nota: "valor estimado R$ 62,43 correto, mas afirma que a tabela de dezembro 'ainda não foi publicada' (deveria dizer só que não está na base)"}
+  20: {veredito: correta}

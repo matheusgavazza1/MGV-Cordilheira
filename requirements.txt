@@ -1,0 +1,11 @@
+openai>=1.40,<3
+chromadb>=0.5,<2
+rank-bm25==0.2.2
+pymupdf>=1.24,<2
+python-docx>=1.1,<2
+openpyxl>=3.1,<4
+beautifulsoup4>=4.12,<5
+pyyaml>=6,<7
+python-dotenv>=1,<2
+streamlit>=1.68,<2   # st.iframe, st.dialog(dismissible), width="stretch"
+pytest>=8,<9

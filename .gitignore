@@ -1,0 +1,11 @@
+# Segredos
+.env
+
+# Ambiente e caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Artefatos gerados pela ingestão (reconstruídos com `python -m cordilheira.ingest`)
+data/

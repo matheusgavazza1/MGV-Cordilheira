@@ -1,0 +1,42 @@
+# Classificação das fontes. Editar este arquivo NÃO exige mudar código.
+# Um documento novo recebe o tipo do primeiro padrão (glob, sem diferenciar maiúsculas) que casar com o nome.
+#
+# autoridade: número maior prevalece quando dois documentos se contradizem.
+# Depois da autoridade, o desempate é: vigência (o mais recente e vigente vence)
+# e especificidade (regra específica vence regra geral).
+
+tipos:
+  - padrao: "Politica_Comercial*"
+    tipo: politica_comercial
+    rotulo: "Política Comercial"   # nome amigável exibido na interface
+    autoridade: 5
+    descricao: "Política Comercial aprovada pela Diretoria; referência oficial para condições comerciais (pedido mínimo, pagamento, descontos, frete, devoluções)."
+  - padrao: "Comunicado*"
+    tipo: comunicado_diretoria
+    rotulo: "Comunicado da Diretoria"   # nome amigável exibido na interface
+    autoridade: 4
+    descricao: "Comunicado da Diretoria Comercial; regra específica e datada que altera condições a partir da data indicada."
+  - padrao: "Tabela_Precos*"
+    tipo: tabela_precos
+    rotulo: "Tabela de Preços"   # nome amigável exibido na interface
+    autoridade: 3
+    descricao: "Tabela de preços mensal; preço, estoque e lead time valem apenas no período de validade indicado na própria tabela."
+  - padrao: "Manual*"
+    tipo: manual_interno
+    rotulo: "Manual de Atendimento"   # nome amigável exibido na interface
+    autoridade: 2
+    descricao: "Manual de Atendimento interno; processos, contatos, prazos de transporte e guia técnico. Delega condições comerciais à Política Comercial."
+  - padrao: "FAQ*"
+    tipo: faq_site
+    rotulo: "FAQ do site"   # nome amigável exibido na interface
+    autoridade: 1
+    descricao: "FAQ público do site; pode estar desatualizado. Não prevalece sobre documentos internos vigentes."
+
+# Usado quando nenhum padrão casa. O relatório de ingestão avisa.
+padrao_desconhecido:
+  tipo: outro
+  autoridade: 1
+  descricao: "Documento sem classificação em config/fontes.yaml."
+
+recuperacao:
+  top_k: 6  # trechos recuperados por pergunta (valor usado na avaliação)
